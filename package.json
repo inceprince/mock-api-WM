@@ -1,0 +1,25 @@
+{
+  "name": "workshop-mantra-mock-api",
+  "version": "1.0.0",
+  "description": "Mock API server for Workshop Mantra platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'No build required for mock API'"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "mock-api",
+    "json-server",
+    "workshop-mantra",
+    "rest-api"
+  ],
+  "author": "Workshop Mantra Team",
+  "license": "MIT"
+}

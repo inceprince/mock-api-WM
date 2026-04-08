@@ -1,0 +1,570 @@
+{
+  "auth": {
+    "login": {
+      "post": {
+        "email": "priya.sharma@techcorp.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 1,
+            "name": "Priya Sharma",
+            "email": "priya.sharma@techcorp.com",
+            "phone": "+91-9876543210",
+            "role": "institution",
+            "roles": ["institution"],
+            "status": "active",
+            "createdAt": "2024-01-15T10:30:00Z",
+            "lastLoginAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "companyName": "TechCorp Solutions",
+              "contactPerson": "Priya Sharma",
+              "industry": "Technology",
+              "teamSize": 150,
+              "billingAddress": {
+                "street": "123 Tech Park, Electronic City",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India",
+                "postalCode": "560100"
+              },
+              "verificationStatus": "verified"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoicHJpeWEuc2hhcm1hQHRlY2hjb3JwLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.NhZUjM0YmQzLWJmNDUtZmI4ZC1hNzE5ZmUzZmQzZmE",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoicHJpeWEuc2hhcm1hQHRlY2hjb3JwLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQyMDQwMCwiZXhwIjoxNzEwNTA0NDAwfQ.abc123def456ghi789jkl012mno345",
+          "expiresIn": 3600
+        }
+      }
+    },
+    "register": {
+      "individual": {
+        "request": {
+          "name": "John Doe",
+          "email": "john.doe@example.com",
+          "password": "password123",
+          "phone": "+1-555-0123",
+          "role": "individual",
+          "interests": ["AI", "Leadership", "Marketing"]
+        },
+        "response": {
+          "user": {
+            "id": 101,
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "phone": "+1-555-0123",
+            "role": "individual",
+            "roles": ["individual"],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "interests": ["AI", "Leadership", "Marketing"],
+              "country": "United States",
+              "learningGoals": ["Career advancement", "Skill development"],
+              "verificationStatus": "pending"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMSwiZW1haWwiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.abc456def789ghi012jkl345mno678pqr901",
+          "message": "Registration successful. Please complete your profile."
+        }
+      },
+      "institution": {
+        "request": {
+          "companyName": "StartupHub Inc",
+          "contactPerson": "Sarah Johnson",
+          "workEmail": "sarah.johnson@startuphub.com",
+          "password": "password123",
+          "phone": "+1-555-0456",
+          "teamSize": 50,
+          "industry": "Technology"
+        },
+        "response": {
+          "user": {
+            "id": 102,
+            "name": "Sarah Johnson",
+            "email": "sarah.johnson@startuphub.com",
+            "phone": "+1-555-0456",
+            "role": "institution",
+            "roles": ["institution"],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "companyName": "StartupHub Inc",
+              "contactPerson": "Sarah Johnson",
+              "industry": "Technology",
+              "teamSize": 50,
+              "billingAddress": {
+                "street": "456 Innovation Drive",
+                "city": "San Francisco",
+                "state": "CA",
+                "country": "United States",
+                "postalCode": "94105"
+              },
+              "verificationStatus": "pending"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMiwidXNtYWlsIjoic2FyYWguam9obHNvbkBzdGFydHVwaHViLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.def789ghi012jkl345mno678pqr901stu234",
+          "message": "Registration successful. Your institution is pending verification."
+        }
+      },
+      "sme": {
+        "request": {
+          "name": "Dr. Michael Chen",
+          "email": "michael.chen@expert.com",
+          "password": "password123",
+          "phone": "+1-555-0789"
+        },
+        "response": {
+          "user": {
+            "id": 103,
+            "name": "Dr. Michael Chen",
+            "email": "michael.chen@expert.com",
+            "phone": "+1-555-0789",
+            "role": "sme",
+            "roles": ["sme"],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "verificationStatus": "pending",
+              "profileCompleted": false
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMywiZW1haWwiOiJtaWNoYWVsLmNoZW5AZXhwZXJ0LmNvbSIsInJvbGVzIjpbInNtZSJdLCJpYXQiOjE3MTA0MTYwMDAsImV4cCI6MTcxMDQyMDQwMDB9.ghi012jkl345mno678pqr901stu234vwx567",
+          "message": "Welcome to Workshop Mantra! Complete your profile to start hosting workshops."
+        }
+      }
+    },
+    "oauth": {
+      "google": {
+        "accessToken": "ya29.a0AfH6SMCsample_google_token",
+        "response": {
+          "user": {
+            "id": 104,
+            "name": "Emily Davis",
+            "email": "emily.davis@gmail.com",
+            "avatar": "https://lh3.googleusercontent.com/photo.jpg",
+            "provider": "google",
+            "role": "individual",
+            "roles": ["individual"],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "givenName": "Emily",
+              "familyName": "Davis",
+              "locale": "en",
+              "verifiedEmail": true,
+              "hd": null
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNCwiZW1haWwiOiJlbWlseS5kYXZpc0BnbWFpbC5jb20iLCJwcm92aWRlciI6Imdvb2dsZSIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.jkl345mno678pqr901stu234vwx567yza890",
+          "needsRoleSelection": false
+        },
+        "newUser": {
+          "accessToken": "ya29.a0AfH6SMCnew_user_google_token",
+          "response": {
+            "user": {
+              "id": 107,
+              "name": "James Miller",
+              "email": "james.miller@techcorp.com",
+              "avatar": "https://lh3.googleusercontent.com/james-photo.jpg",
+              "provider": "google",
+              "role": null,
+              "roles": [],
+              "status": "active",
+              "createdAt": "2024-03-14T12:00:00Z",
+              "profile": {
+                "givenName": "James",
+                "familyName": "Miller",
+                "locale": "en",
+                "verifiedEmail": true,
+                "hd": "techcorp.com"
+              }
+            },
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNywiZW1haWwiOiJqYW1lcy5taWxsZXJAdGVjaGNvcnAuY29tIiwicHJvdmlkZXIiOiJnb29nbGUiLCJyb2xlcyI6W10sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.stu234vwx567yza890bcd123efg456hij789",
+            "needsRoleSelection": true
+          }
+        }
+      },
+      "linkedin": {
+        "accessToken": "AQVi sample_linkedin_token",
+        "response": {
+          "user": {
+            "id": 105,
+            "name": "Robert Wilson",
+            "email": "robert.wilson@company.com",
+            "avatar": "https://media.licdn.com/dms/photo.jpg",
+            "provider": "linkedin",
+            "role": null,
+            "roles": [],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z"
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNSwiZW1haWwiOiJyb2JlcnQud2lsc29uQGNvbXBhbnkuY29tIiwicHJvdmlkZXIiOiJsaW5rZWRpbiIsInJvbGVzIjpbXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.mno678pqr901stu234vwx567yza890bcd123",
+          "needsRoleSelection": true
+        }
+      },
+      "github": {
+        "accessToken": "gho_16C7e42F292c6912E7710c838347Ae178B4a",
+        "response": {
+          "user": {
+            "id": 106,
+            "name": "Alex Thompson",
+            "email": "alex.thompson@github.com",
+            "username": "alexthompson",
+            "avatar": "https://avatars.githubusercontent.com/u/1234567?v=4",
+            "provider": "github",
+            "role": "individual",
+            "roles": ["individual"],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "bio": "Full-stack developer passionate about open source",
+              "location": "San Francisco, CA",
+              "company": "Tech Innovations Inc",
+              "blog": "https://alexthompson.dev",
+              "publicRepos": 42,
+              "followers": 156,
+              "following": 89
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNiwiZW1haWwiOiJhbGV4LnRob21wc29uQGdpdGh1Yi5jb20iLCJwcm92aWRlciI6ImdpdGh1YiIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.pqr901stu234vwx567yza890bcd123efg456",
+          "needsRoleSelection": false
+        }
+      }
+    },
+    "refresh": {
+      "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoicHJpeWEuc2hhcm1hQHRlY2hjb3JwLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQyMDQwMCwiZXhwIjoxNzEwNTA0NDAwfQ.NhZUjM0YmQzLWJmNDUtZmI4ZC1hNzE5ZmUzZmQzZmE",
+      "response": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoicHJpeWEuc2hhcm1hQHRlY2hjb3JwLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQyMDQwMCwiZXhwIjoxNzEwNDIwNDAwfQ.new_token_here",
+        "expiresIn": 3600
+      }
+    },
+    "logout": {
+      "response": {
+        "message": "Logged out successfully"
+      }
+    },
+    "profile": {
+      "get": {
+        "individual": {
+          "user": {
+            "id": 7,
+            "name": "Anjali Patel",
+            "email": "anjali.p@gmail.com",
+            "phone": "+91-5432109876",
+            "role": "individual",
+            "roles": ["individual"],
+            "status": "active",
+            "createdAt": "2024-02-10T10:10:00Z",
+            "profile": {
+              "interests": ["AI", "Machine Learning", "Data Science"],
+              "country": "India",
+              "learningGoals": ["Career growth", "Technical skills"],
+              "bio": "Passionate about AI and machine learning with 3+ years of experience.",
+              "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+              "verificationStatus": "verified"
+            }
+          }
+        },
+        "institution": {
+          "user": {
+            "id": 1,
+            "name": "Priya Sharma",
+            "email": "priya.sharma@techcorp.com",
+            "phone": "+91-9876543210",
+            "role": "institution",
+            "roles": ["institution"],
+            "status": "active",
+            "createdAt": "2024-01-15T10:30:00Z",
+            "profile": {
+              "companyName": "TechCorp Solutions",
+              "contactPerson": "Priya Sharma",
+              "industry": "Technology",
+              "teamSize": 150,
+              "billingAddress": {
+                "street": "123 Tech Park, Electronic City",
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India",
+                "postalCode": "560100"
+              },
+              "verificationStatus": "verified",
+              "teamMembers": [
+                {
+                  "id": 201,
+                  "name": "Rahul Kumar",
+                  "email": "rahul.k@techcorp.com",
+                  "department": "Engineering",
+                  "role": "Senior Developer",
+                  "workshopsCompleted": 5,
+                  "skillsAcquired": ["React", "Node.js", "AWS"],
+                  "lastActivity": "2024-03-10T15:30:00Z"
+                },
+                {
+                  "id": 202,
+                  "name": "Neha Singh",
+                  "email": "neha.s@techcorp.com",
+                  "department": "Product",
+                  "role": "Product Manager",
+                  "workshopsCompleted": 3,
+                  "skillsAcquired": ["Product Management", "Agile", "Leadership"],
+                  "lastActivity": "2024-03-12T11:20:00Z"
+                }
+              ]
+            }
+          }
+        },
+        "sme": {
+          "user": {
+            "id": 3,
+            "name": "Dr. Anjali Nair",
+            "email": "anjali.nair@expert.com",
+            "phone": "+91-9898989898",
+            "role": "sme",
+            "roles": ["sme"],
+            "status": "active",
+            "createdAt": "2024-01-10T09:15:00Z",
+            "profile": {
+              "headline": "Senior Cloud Architect & DevOps Expert",
+              "bio": "12+ years of experience in cloud computing and DevOps. Worked with Fortune 500 companies to migrate their infrastructure to cloud. Specialized in AWS, Azure, and Kubernetes. Based in Bangalore, India.",
+              "experienceYears": 12,
+              "linkedinUrl": "https://linkedin.com/in/anjalinair",
+              "resumeUrl": "https://resumes.workshopmantra.com/anjali-nair.pdf",
+              "verificationStatus": "verified",
+              "rating": 4.8,
+              "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+              "sampleVideoUrl": "https://videos.workshopmantra.com/sme/anjali-intro.mp4",
+              "expertise": ["Cloud Computing", "DevOps", "AWS", "Azure", "Kubernetes", "Terraform"],
+              "certifications": [
+                {
+                  "name": "AWS Solutions Architect Professional",
+                  "issuer": "Amazon Web Services",
+                  "year": 2022,
+                  "certificateUrl": "https://certificates.workshopmantra.com/aws-sa.pdf"
+                },
+                {
+                  "name": "Kubernetes Administrator",
+                  "issuer": "Cloud Native Computing Foundation",
+                  "year": 2023,
+                  "certificateUrl": "https://certificates.workshopmantra.com/cka.pdf"
+                }
+              ],
+              "workshopsCreated": 8,
+              "totalParticipants": 156,
+              "averageRating": 4.8,
+              "profileCompleted": true
+            }
+          }
+        }
+      },
+      "update": {
+        "interests": {
+          "request": {
+            "interests": ["AI", "Machine Learning", "Blockchain", "Cybersecurity"]
+          },
+          "response": {
+            "interests": ["AI", "Machine Learning", "Blockchain", "Cybersecurity"],
+            "message": "Interests updated successfully"
+          }
+        },
+        "smeProfile": {
+          "request": {
+            "professionalDetails": {
+              "jobTitle": "Senior AI Researcher",
+              "company": "AI Research Labs",
+              "experienceYears": 15,
+              "linkedinUrl": "https://linkedin.com/in/michaelchen"
+            },
+            "expertise": ["Artificial Intelligence", "Machine Learning", "Deep Learning", "NLP"],
+            "certifications": [
+              {
+                "name": "PhD in Machine Learning",
+                "issuer": "MIT",
+                "year": 2015,
+                "certificateUrl": "https://certificates.workshopmantra.com/phd-ml.pdf"
+              }
+            ]
+          },
+          "response": {
+            "message": "Profile submitted for verification",
+            "status": "pending",
+            "submittedAt": "2024-03-14T12:00:00Z"
+          }
+        }
+      }
+    },
+    "verification": {
+      "smeStatus": {
+        "pending": {
+          "status": "pending",
+          "submittedAt": "2024-03-14T12:00:00Z",
+          "verifiedAt": null,
+          "notes": null
+        },
+        "verified": {
+          "status": "verified",
+          "submittedAt": "2024-03-10T10:00:00Z",
+          "verifiedAt": "2024-03-12T15:30:00Z",
+          "verifiedBy": {
+            "id": 11,
+            "name": "Admin User"
+          },
+          "notes": "All documents verified successfully. Strong professional background confirmed."
+        },
+        "rejected": {
+          "status": "rejected",
+          "submittedAt": "2024-03-08T14:00:00Z",
+          "verifiedAt": "2024-03-09T09:30:00Z",
+          "verifiedBy": {
+            "id": 11,
+            "name": "Admin User"
+          },
+          "notes": "Insufficient documentation provided. Please upload valid certificates and professional references."
+        }
+      }
+    }
+  },
+  "errors": {
+    "invalidCredentials": {
+      "status": 401,
+      "error": {
+        "code": "INVALID_CREDENTIALS",
+        "message": "Invalid email or password",
+        "details": "The provided credentials do not match our records"
+      }
+    },
+    "userNotFound": {
+      "status": 404,
+      "error": {
+        "code": "USER_NOT_FOUND",
+        "message": "User not found",
+        "details": "No user exists with the provided email address"
+      }
+    },
+    "emailExists": {
+      "status": 409,
+      "error": {
+        "code": "EMAIL_EXISTS",
+        "message": "Email already registered",
+        "details": "An account with this email address already exists"
+      }
+    },
+    "tokenExpired": {
+      "status": 401,
+      "error": {
+        "code": "TOKEN_EXPIRED",
+        "message": "Authentication token has expired",
+        "details": "Please log in again to get a new token"
+      }
+    },
+    "insufficientPermissions": {
+      "status": 403,
+      "error": {
+        "code": "INSUFFICIENT_PERMISSIONS",
+        "message": "Insufficient permissions",
+        "details": "You don't have permission to access this resource"
+      }
+    },
+    "accountSuspended": {
+      "status": 403,
+      "error": {
+        "code": "ACCOUNT_SUSPENDED",
+        "message": "Account suspended",
+        "details": "Your account has been suspended. Please contact support."
+      }
+    },
+    "oauthTokenInvalid": {
+      "status": 401,
+      "error": {
+        "code": "OAUTH_TOKEN_INVALID",
+        "message": "Invalid OAuth token",
+        "details": "The provided OAuth token is invalid or has expired"
+      }
+    },
+    "oauthEmailExists": {
+      "status": 409,
+      "error": {
+        "code": "OAUTH_EMAIL_EXISTS",
+        "message": "Email already registered with different provider",
+        "details": "This email is already registered with another authentication method"
+      }
+    },
+    "oauthProviderError": {
+      "status": 400,
+      "error": {
+        "code": "OAUTH_PROVIDER_ERROR",
+        "message": "OAuth provider error",
+        "details": "Failed to authenticate with the OAuth provider"
+      }
+    }
+  },
+  "endpoints": {
+    "login": {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "description": "Authenticate user with email and password"
+    },
+    "register": {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "description": "Register new user with role assignment"
+    },
+    "oauth": {
+      "google": {
+        "method": "POST",
+        "path": "/api/auth/oauth/google",
+        "description": "Authenticate with Google OAuth"
+      },
+      "linkedin": {
+        "method": "POST",
+        "path": "/api/auth/oauth/linkedin",
+        "description": "Authenticate with LinkedIn OAuth"
+      },
+      "github": {
+        "method": "POST",
+        "path": "/api/auth/oauth/github",
+        "description": "Authenticate with GitHub OAuth"
+      }
+    },
+    "refresh": {
+      "method": "POST",
+      "path": "/api/auth/refresh",
+      "description": "Refresh JWT token"
+    },
+    "logout": {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "description": "Logout user and invalidate token"
+    },
+    "profile": {
+      "get": {
+        "method": "GET",
+        "path": "/api/users/profile",
+        "description": "Get current user profile"
+      },
+      "update": {
+        "method": "PUT",
+        "path": "/api/users/profile",
+        "description": "Update user profile"
+      }
+    },
+    "interests": {
+      "update": {
+        "method": "POST",
+        "path": "/api/users/interests",
+        "description": "Update learning interests"
+      }
+    },
+    "smeVerification": {
+      "submit": {
+        "method": "POST",
+        "path": "/api/sme/profile/complete",
+        "description": "Submit SME profile for verification"
+      },
+      "status": {
+        "method": "GET",
+        "path": "/api/sme/verification/status",
+        "description": "Check SME verification status"
+      }
+    }
+  }
+}

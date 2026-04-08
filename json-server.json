@@ -1,0 +1,8 @@
+{
+  "port": 5000,
+  "host": "0.0.0.0",
+  "watch": true,
+  "readOnly": false,
+  "noCors": false,
+  "noGzip": false
+}

@@ -1,0 +1,4242 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "email": "priya.sharma@techcorp.com",
+      "phone": "+91-9876543210",
+      "role": "institution",
+      "status": "active",
+      "created_at": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Kumar",
+      "email": "rahul.kumar@gmail.com",
+      "phone": "+91-9123456789",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-01-20T14:22:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Anjali Nair",
+      "email": "anjali.nair@expert.com",
+      "phone": "+91-9898989898",
+      "role": "sme",
+      "status": "active",
+      "created_at": "2024-01-10T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Amit Kumar",
+      "email": "amit.kumar@startup.io",
+      "phone": "+91-8765432109",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-02-01T11:45:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Priya Singh",
+      "email": "priya.s@university.edu",
+      "phone": "+91-7654321098",
+      "role": "institution",
+      "status": "active",
+      "created_at": "2024-02-05T16:30:00Z"
+    },
+    {
+      "id": 6,
+      "name": "Prof. Rajesh Kumar",
+      "email": "rajesh.kumar@expert.com",
+      "phone": "+91-6543210987",
+      "role": "sme",
+      "status": "active",
+      "created_at": "2024-01-25T13:20:00Z"
+    },
+    {
+      "id": 7,
+      "name": "Anjali Patel",
+      "email": "anjali.p@gmail.com",
+      "phone": "+91-5432109876",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-02-10T10:10:00Z"
+    },
+    {
+      "id": 8,
+      "name": "Vikram Sharma",
+      "email": "vikram.sharma@techcorp.com",
+      "phone": "+91-4321098765",
+      "role": "institution",
+      "status": "active",
+      "created_at": "2024-02-12T15:40:00Z"
+    },
+    {
+      "id": 9,
+      "name": "Dr. Sneha Reddy",
+      "email": "sneha.reddy@expert.com",
+      "phone": "+91-3210987654",
+      "role": "sme",
+      "status": "active",
+      "created_at": "2024-01-18T12:35:00Z"
+    },
+    {
+      "id": 10,
+      "name": "Rohit Gupta",
+      "email": "rohit.gupta@startup.io",
+      "phone": "+91-2109876543",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-02-15T09:50:00Z"
+    },
+    {
+      "id": 101,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "phone": "+1-555-0123",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-03-14T12:00:00Z"
+    },
+    {
+      "id": 102,
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@startuphub.com",
+      "phone": "+1-555-0456",
+      "role": "institution",
+      "status": "active",
+      "created_at": "2024-03-14T12:00:00Z"
+    },
+    {
+      "id": 103,
+      "name": "Dr. Michael Chen",
+      "email": "michael.chen@expert.com",
+      "phone": "+1-555-0789",
+      "role": "sme",
+      "status": "active",
+      "created_at": "2024-03-14T12:00:00Z"
+    },
+    {
+      "id": 104,
+      "name": "Emily Davis",
+      "email": "emily.davis@gmail.com",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-03-14T12:00:00Z"
+    },
+    {
+      "id": 105,
+      "name": "Robert Wilson",
+      "email": "robert.wilson@company.com",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-03-14T12:00:00Z"
+    },
+    {
+      "id": 107,
+      "name": "James Miller",
+      "email": "james.miller@techcorp.com",
+      "role": "individual",
+      "status": "active",
+      "created_at": "2024-03-14T12:00:00Z"
+    },
+    {
+      "id": 999,
+      "name": "Admin User",
+      "email": "admin@workshopmantra.com",
+      "phone": "+91-9000000000",
+      "role": "admin",
+      "status": "active",
+      "created_at": "2026-03-27T06:43:53.931Z"
+    },
+    {
+      "id": 1000,
+      "name": "anjali.nair@expert.com",
+      "email": "inceprince92@gmail.com",
+      "phone": "9031774100",
+      "role": "institution",
+      "status": "active",
+      "created_at": "2026-03-30T09:53:22.219Z"
+    }
+  ],
+  "auth": {
+    "login": {
+      "priya.sharma@techcorp.com": {
+        "email": "priya.sharma@techcorp.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 1,
+            "name": "Priya Sharma",
+            "email": "priya.sharma@techcorp.com",
+            "phone": "+91-9876543210",
+            "role": "institution",
+            "roles": [
+              "institution"
+            ],
+            "status": "active",
+            "createdAt": "2024-01-15T10:30:00Z",
+            "lastLoginAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "companyName": "TechCorp Solutions",
+              "contactPerson": "Priya Sharma",
+              "industry": "Technology",
+              "teamSize": 150,
+              "billingAddress": {
+                "street": "123 Tech Park, Electronic City",
+                "line2": null,
+                "city": "Bangalore",
+                "state": "Karnataka",
+                "country": "India",
+                "postalCode": "560100"
+              },
+              "verificationStatus": "verified",
+              "bio": null,
+              "registrationNumber": "REG-1",
+              "websiteUrl": null,
+              "updatedAt": "2026-04-01T09:16:10.653Z"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoicHJpeWEuc2hhcm1hQHRlY2hjb3JwLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.NhZUjM0YmQzLWJmNDUtZmI4ZC1hNzE5ZmUzZmQzZmE",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEsImVtYWlsIjoicHJpeWEuc2hhcm1hQHRlY2hjb3JwLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQyMDQwMCwiZXhwIjoxNzEwNTA0NDAwfQ.abc123def456ghi789jkl012mno345",
+          "expiresIn": 3600
+        }
+      },
+      "john.doe@example.com": {
+        "email": "john.doe@example.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 101,
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "phone": "+1-555-0123",
+            "role": "individual",
+            "roles": [
+              "individual"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "interests": [
+                "AI",
+                "Leadership",
+                "Marketing"
+              ],
+              "country": "United States",
+              "learningGoals": [
+                "Career advancement",
+                "Skill development"
+              ],
+              "verificationStatus": "pending",
+              "bio": null,
+              "dateOfBirth": null,
+              "gender": null,
+              "profession": null,
+              "updatedAt": "2026-04-02T16:16:24.795Z"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMSwiZW1haWwiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDIwMDAwLCJleHAiOjE3MTA0MjA0MDB9.abc456def789ghi012jkl345mno678pqr901",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMSwiZW1haWwiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDIwMDAwLCJleHAiOjE3MTA0MjA0MDB9.john456refresh789token012",
+          "expiresIn": 3600
+        }
+      },
+      "alex.johnson@gmail.com": {
+        "email": "alex.johnson@gmail.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 108,
+            "name": "Alex Johnson",
+            "email": "alex.johnson@gmail.com",
+            "phone": "+1-555-9999",
+            "role": "individual",
+            "roles": [
+              "individual"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-15T10:00:00Z",
+            "profile": {
+              "interests": [
+                "Web Development",
+                "React",
+                "JavaScript"
+              ],
+              "country": "United States",
+              "learningGoals": [
+                "Career advancement",
+                "Skill development"
+              ],
+              "verificationStatus": "verified"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwOCwiZW1haWwiOiJhbGV4LmpvaG5zb25AZ21haWwuY29tIiwicm9sZXMiOlsiaW5kaXZpZHVhbCJdLCJpYXQiOjE3MTA0MjAwMDAsImV4cCI6MTcxMDQyMDQwMH0.xyz789abc123def456ghi789jkl012mno345",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwOCwiZW1haWwiOiJhbGV4LmpvaG5zb25AZ21haWwuY29tIiwicm9sZXMiOlsiaW5kaXZpZHVhbCJdLCJpYXQiOjE3MTA0MjAwMDAsImV4cCI6MTcxMDQyMDQwMH0.alex789refresh123token456",
+          "expiresIn": 3600
+        }
+      },
+      "anjali.nair@expert.com": {
+        "email": "anjali.nair@expert.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 3,
+            "name": "Dr. Anjali Nair",
+            "email": "anjali.nair@expert.com",
+            "phone": "+91-9898989898",
+            "role": "sme",
+            "roles": [
+              "sme"
+            ],
+            "status": "active",
+            "createdAt": "2024-01-10T09:15:00Z",
+            "lastLoginAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "headline": "Senior Cloud Architect & DevOps Expert",
+              "bio": "12+ years of experience in cloud computing and DevOps. Worked with Fortune 500 companies to migrate their infrastructure to cloud. Specialized in AWS, Azure, and Kubernetes. Based in Bangalore, India.",
+              "experienceYears": 12,
+              "linkedinUrl": "https://linkedin.com/in/anjalinair",
+              "resumeUrl": "https://resumes.workshopmantra.com/anjali-nair.pdf",
+              "verificationStatus": "verified",
+              "rating": 4.8,
+              "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+              "sampleVideoUrl": "https://videos.workshopmantra.com/sme/anjali-intro.mp4",
+              "expertise": [
+                "Cloud Computing",
+                "DevOps",
+                "AWS",
+                "Azure",
+                "Kubernetes",
+                "Terraform"
+              ],
+              "certifications": [
+                {
+                  "name": "AWS Solutions Architect Professional",
+                  "issuer": "Amazon Web Services",
+                  "year": 2022,
+                  "certificateUrl": "https://certificates.workshopmantra.com/aws-sa.pdf"
+                },
+                {
+                  "name": "Kubernetes Administrator",
+                  "issuer": "Cloud Native Computing Foundation",
+                  "year": 2023,
+                  "certificateUrl": "https://certificates.workshopmantra.com/cka.pdf"
+                }
+              ],
+              "workshopsCreated": 8,
+              "totalParticipants": 156,
+              "averageRating": 4.8,
+              "profileCompleted": true
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjMsImVtYWlsIjoiYW5qYWxpLm5haXJAZXhwZXJ0LmNvbSIsInJvbGVzIjpbInNtZSJdLCJpYXQiOjE3MTA0MTYwMDAsImV4cCI6MTcxMDQyMDQwMH9.anjali_token_here",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjMsImVtYWlsIjoiYW5qYWxpLm5haXJAZXhwZXJ0LmNvbSIsInJvbGVzIjpbInNtZSJdLCJpYXQiOjE3MTA0MjA0MDAsImV4cCI6MTcxMDUwNDQwMH9.anjali_refresh_token",
+          "expiresIn": 3600
+        }
+      },
+      "michael.chen@expert.com": {
+        "email": "michael.chen@expert.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 103,
+            "name": "Dr. Michael Chen",
+            "email": "michael.chen@expert.com",
+            "phone": "+1-555-0789",
+            "role": "sme",
+            "roles": [
+              "sme"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "lastLoginAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "headline": "AI & Machine Learning Expert",
+              "bio": "PhD in Machine Learning with 10+ years of experience in AI research and development. Specialized in deep learning, NLP, and computer vision.",
+              "experienceYears": 10,
+              "linkedinUrl": "https://linkedin.com/in/michaelchen",
+              "resumeUrl": "https://resumes.workshopmantra.com/michael-chen.pdf",
+              "verificationStatus": "verified",
+              "rating": 4.9,
+              "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&crop=face",
+              "sampleVideoUrl": "https://videos.workshopmantra.com/sme/michael-intro.mp4",
+              "expertise": [
+                "Artificial Intelligence",
+                "Machine Learning",
+                "Deep Learning",
+                "NLP",
+                "Computer Vision",
+                "Python"
+              ],
+              "certifications": [
+                {
+                  "name": "PhD in Machine Learning",
+                  "issuer": "MIT",
+                  "year": 2015,
+                  "certificateUrl": "https://certificates.workshopmantra.com/phd-ml.pdf"
+                }
+              ],
+              "workshopsCreated": 12,
+              "totalParticipants": 234,
+              "averageRating": 4.9,
+              "profileCompleted": true
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMywiZW1haWwiOiJtaWNoYWxlLmNoZW5AZXhwZXJ0LmNvbSIsInJvbGVzIjpbInNtZSJdLCJpYXQiOjE3MTA0MTYwMDAsImV4cCI6MTcxMDQyMDQwMH9.michael_token_here",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMywiZW1haWwiOiJtaWNoYWxlLmNoZW5AZXhwZXJ0LmNvbSIsInJvbGVzIjpbInNtZSJdLCJpYXQiOjE3MTA0MjA0MDAsImV4cCI6MTcxMDUwNDQwMH9.michael_refresh_token",
+          "expiresIn": 3600
+        }
+      },
+      "sarah.williams@expert.com": {
+        "email": "sarah.williams@expert.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 104,
+            "name": "Sarah Williams",
+            "email": "sarah.williams@expert.com",
+            "phone": "+1-555-0987",
+            "role": "sme",
+            "roles": [
+              "sme"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "lastLoginAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "headline": "UX/UI Design & Product Management Expert",
+              "bio": "8+ years of experience in UX/UI design and product management. Worked with startups and Fortune 500 companies to create user-centered digital products.",
+              "experienceYears": 8,
+              "linkedinUrl": "https://linkedin.com/in/sarahwilliams",
+              "resumeUrl": "https://resumes.workshopmantra.com/sarah-williams.pdf",
+              "verificationStatus": "verified",
+              "rating": 4.7,
+              "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face",
+              "sampleVideoUrl": "https://videos.workshopmantra.com/sme/sarah-intro.mp4",
+              "expertise": [
+                "UX Design",
+                "UI Design",
+                "Product Management",
+                "Figma",
+                "Adobe Creative Suite",
+                "Design Systems"
+              ],
+              "certifications": [
+                {
+                  "name": "Google UX Design Certificate",
+                  "issuer": "Google",
+                  "year": 2021,
+                  "certificateUrl": "https://certificates.workshopmantra.com/google-ux.pdf"
+                }
+              ],
+              "workshopsCreated": 6,
+              "totalParticipants": 89,
+              "averageRating": 4.7,
+              "profileCompleted": true
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNCwiZW1haWwiOiJzYXJhaC53aWxsaWFtc0BleHBlcnQuY29tIiwicm9sZXMiOlsic21lIl0sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.sarah_token_here",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNCwiZW1haWwiOiJzYXJhaC53aWxsaWFtc0BleHBlcnQuY29tIiwicm9sZXMiOlsic21lIl0sImlhdCI6MTcxMDQyMDQwMCwiZXhwIjoxNzEwNTA0NDAwfQ.sarah_refresh_token",
+          "expiresIn": 3600
+        }
+      },
+      "admin@workshopmantra.com": {
+        "email": "admin@workshopmantra.com",
+        "password": "password123",
+        "response": {
+          "user": {
+            "id": 999,
+            "name": "Admin User",
+            "email": "admin@workshopmantra.com",
+            "phone": "+91-9000000000",
+            "role": "admin",
+            "roles": [
+              "admin"
+            ],
+            "status": "active",
+            "createdAt": "2026-03-27T06:43:53.935Z",
+            "profile": {
+              "verificationStatus": "verified"
+            }
+          },
+          "token": "mock_admin_token",
+          "refreshToken": "mock_admin_refresh",
+          "expiresIn": 3600
+        }
+      },
+      "inceprince92@gmail.com": {
+        "email": "inceprince92@gmail.com",
+        "password": "Prince21@",
+        "response": {
+          "user": {
+            "id": 1000,
+            "name": "anjali.nair@expert.com",
+            "email": "inceprince92@gmail.com",
+            "phone": "9031774100",
+            "role": "institution",
+            "roles": [
+              "institution"
+            ],
+            "status": "active",
+            "createdAt": "2026-03-30T09:53:22.220Z",
+            "profile": {
+              "companyName": "anjali.nair@expert.com",
+              "contactPerson": "9031774100",
+              "organisationType": "svsvv",
+              "location": "bang",
+              "verificationStatus": "pending"
+            }
+          }
+        }
+      }
+    },
+    "register": {
+      "individual": {
+        "request": {
+          "name": "John Doe",
+          "email": "john.doe@example.com",
+          "password": "password123",
+          "phone": "+1-555-0123",
+          "role": "individual",
+          "interests": [
+            "AI",
+            "Leadership",
+            "Marketing"
+          ]
+        },
+        "response": {
+          "user": {
+            "id": 101,
+            "name": "John Doe",
+            "email": "john.doe@example.com",
+            "phone": "+1-555-0123",
+            "role": "individual",
+            "roles": [
+              "individual"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "interests": [
+                "AI",
+                "Leadership",
+                "Marketing"
+              ],
+              "country": "United States",
+              "learningGoals": [
+                "Career advancement",
+                "Skill development"
+              ],
+              "verificationStatus": "pending"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMSwiZW1haWwiOiJqb2huLmRvZUBleGFtcGxlLmNvbSIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.abc456def789ghi012jkl345mno678pqr901",
+          "message": "Registration successful. Please complete your profile."
+        }
+      },
+      "institution": {
+        "request": {
+          "companyName": "StartupHub Inc",
+          "contactPerson": "Sarah Johnson",
+          "workEmail": "sarah.johnson@startuphub.com",
+          "password": "password123",
+          "phone": "+1-555-0456",
+          "teamSize": 50,
+          "industry": "Technology"
+        },
+        "response": {
+          "user": {
+            "id": 102,
+            "name": "Sarah Johnson",
+            "email": "sarah.johnson@startuphub.com",
+            "phone": "+1-555-0456",
+            "role": "institution",
+            "roles": [
+              "institution"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "companyName": "StartupHub Inc",
+              "contactPerson": "Sarah Johnson",
+              "industry": "Technology",
+              "teamSize": 50,
+              "billingAddress": {
+                "street": "456 Innovation Drive",
+                "city": "San Francisco",
+                "state": "CA",
+                "country": "United States",
+                "postalCode": "94105"
+              },
+              "verificationStatus": "pending"
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMiwidXNtYWlsIjoic2FyYWguam9obHNvbkBzdGFydHVwaHViLmNvbSIsInJvbGVzIjpbImluc3RpdHV0aW9uIl0sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.def789ghi012jkl345mno678pqr901stu234",
+          "message": "Registration successful. Your institution is pending verification."
+        }
+      },
+      "sme": {
+        "request": {
+          "name": "Dr. Michael Chen",
+          "email": "michael.chen@expert.com",
+          "password": "password123",
+          "phone": "+1-555-0789"
+        },
+        "response": {
+          "user": {
+            "id": 103,
+            "name": "Dr. Michael Chen",
+            "email": "michael.chen@expert.com",
+            "phone": "+1-555-0789",
+            "role": "sme",
+            "roles": [
+              "sme"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "verificationStatus": "pending",
+              "profileCompleted": false
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwMywiZW1haWwiOiJtaWNoYWVsLmNoZW5AZXhwZXJ0LmNvbSIsInJvbGVzIjpbInNtZSJdLCJpYXQiOjE3MTA0MTYwMDAsImV4cCI6MTcxMDQyMDQwMDB9.ghi012jkl345mno678pqr901stu234vwx567",
+          "message": "Welcome to Workshop Mantra! Complete your profile to start hosting workshops."
+        }
+      }
+    },
+    "oauth": {
+      "google": {
+        "accessToken": "ya29.a0AfH6SMCsample_google_token",
+        "response": {
+          "user": {
+            "id": 104,
+            "name": "Emily Davis",
+            "email": "emily.davis@gmail.com",
+            "avatar": "https://lh3.googleusercontent.com/photo.jpg",
+            "provider": "google",
+            "role": "individual",
+            "roles": [
+              "individual"
+            ],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z",
+            "profile": {
+              "givenName": "Emily",
+              "familyName": "Davis",
+              "locale": "en",
+              "verifiedEmail": true,
+              "hd": null
+            }
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNCwiZW1haWwiOiJlbWlseS5kYXZpc0BnbWFpbC5jb20iLCJwcm92aWRlciI6Imdvb2dsZSIsInJvbGVzIjpbImluZGl2aWR1YWwiXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.jkl345mno678pqr901stu234vwx567yza890",
+          "needsRoleSelection": false
+        },
+        "newUser": {
+          "accessToken": "ya29.a0AfH6SMCnew_user_google_token",
+          "response": {
+            "user": {
+              "id": 107,
+              "name": "James Miller",
+              "email": "james.miller@techcorp.com",
+              "avatar": "https://lh3.googleusercontent.com/james-photo.jpg",
+              "provider": "google",
+              "role": null,
+              "roles": [],
+              "status": "active",
+              "createdAt": "2024-03-14T12:00:00Z",
+              "profile": {
+                "givenName": "James",
+                "familyName": "Miller",
+                "locale": "en",
+                "verifiedEmail": true,
+                "hd": "techcorp.com"
+              }
+            },
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNywiZW1haWwiOiJqYW1lcy5taWxsZXJAdGVjaGNvcnAuY29tIiwicHJvdmlkZXIiOiJnb29nbGUiLCJyb2xlcyI6W10sImlhdCI6MTcxMDQxNjAwMCwiZXhwIjoxNzEwNDIwNDAwfQ.stu234vwx567yza890bcd123efg456hij789",
+            "needsRoleSelection": true
+          }
+        }
+      },
+      "linkedin": {
+        "accessToken": "AQVi sample_linkedin_token",
+        "response": {
+          "user": {
+            "id": 105,
+            "name": "Robert Wilson",
+            "email": "robert.wilson@company.com",
+            "avatar": "https://media.licdn.com/dms/photo.jpg",
+            "provider": "linkedin",
+            "role": null,
+            "roles": [],
+            "status": "active",
+            "createdAt": "2024-03-14T12:00:00Z"
+          },
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjEwNSwiZW1haWwiOiJyb2JlcnQud2lsc29uQGNvbXBhbnkuY29tIiwicHJvdmlkZXIiOiJsaW5rZWRpbiIsInJvbGVzIjpbXSwiaWF0IjoxNzEwNDE2MDAwLCJleHAiOjE3MTA0MjA0MDB9.mno678pqr901stu234vwx567yza890bcd123efg456hij789"
+        }
+      }
+    }
+  },
+  "workshops": [
+    {
+      "id": "wrk-102",
+      "smeProfileId": "1",
+      "userId": "3",
+      "name": "Kubernetes for Platform Teams",
+      "description": "Hands-on workshop for engineering teams covering cluster architecture, deployment pipelines, scaling patterns, and production troubleshooting.",
+      "minPrice": 32000,
+      "maxPrice": 32000,
+      "audienceType": "TEAM",
+      "individualPrice": 0,
+      "teamPriceMin": 32000,
+      "teamPriceMax": 32000,
+      "includedParticipants": 25,
+      "extraParticipantRate": 1200,
+      "negotiable": false,
+      "mode": "OFFLINE",
+      "type": "TECHNICAL",
+      "location": "Bangalore",
+      "durationHours": 8,
+      "preferredDate": "2026-04-26T09:30",
+      "startDate": "2026-04-26T09:30",
+      "endDate": "2026-04-26T09:30",
+      "level": "ADVANCED",
+      "categorySlug": "kubernetes",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-18T08:10:00.000Z",
+      "updatedAt": "2026-03-30T08:53:20.090Z",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format&fit=crop"
+      ],
+      "videoUrl": "https://videos.workshopmantra.com/workshops/kubernetes-platform-teams-intro.mp4",
+      "media": [
+        {
+          "type": "IMAGE",
+          "role": "THUMBNAIL",
+          "url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "VIDEO",
+          "role": "INTRO",
+          "url": "https://videos.workshopmantra.com/workshops/kubernetes-platform-teams-intro.mp4"
+        }
+      ],
+      "availability": {
+        "dayPreference": "WEEKDAY",
+        "availableDays": [
+          "TUESDAY",
+          "THURSDAY",
+          "FRIDAY"
+        ],
+        "preferredTimeSlots": [
+          "09:00 - 11:00",
+          "14:00 - 16:00"
+        ]
+      },
+      "sampleBookingPayloads": {
+        "institution": {
+          "requestedDate": "2026-05-05",
+          "requestedTime": "10:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Upskill platform and DevOps teams on Kubernetes operations and production debugging.",
+          "notes": "Please include one lab segment around deployment rollback and cluster troubleshooting.",
+          "teamSize": 30,
+          "organizationName": "TechCorp Solutions",
+          "contactPersonName": "Priya Sharma",
+          "contactPersonEmail": "priya.sharma@techcorp.com",
+          "contactPersonPhone": "+91-9876543210",
+          "designation": "L&D Manager",
+          "sessionDetails": {
+            "mode": "offline",
+            "online": null,
+            "offline": {
+              "street": "123 Tech Park, Electronic City Phase 1",
+              "city": "Bangalore",
+              "state": "Karnataka",
+              "pincode": "560100",
+              "landmark": "Near Infosys Gate 2"
+            }
+          }
+        },
+        "individual": {
+          "requestedDate": "2026-05-09",
+          "requestedTime": "11:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Get practical understanding of Kubernetes basics and deployment workflows.",
+          "notes": "Interested in joining if there is an open cohort or small group seat.",
+          "individualName": "Rahul Kumar",
+          "individualEmail": "rahul.kumar@gmail.com",
+          "individualPhone": "+91-9123456789",
+          "sessionDetails": {
+            "mode": "online",
+            "online": {
+              "timezone": "Asia/Kolkata",
+              "platformPreference": "Google Meet"
+            },
+            "offline": null
+          }
+        }
+      }
+    },
+    {
+      "id": "wrk-103",
+      "smeProfileId": "2",
+      "userId": "6",
+      "name": "Applied AI for Product Teams",
+      "description": "Designed for product managers and leads to identify AI use cases, evaluate feasibility, and frame delivery roadmaps with real-world examples.",
+      "minPrice": 20000,
+      "maxPrice": 28000,
+      "audienceType": "BOTH",
+      "individualPrice": 3500,
+      "teamPriceMin": 20000,
+      "teamPriceMax": 28000,
+      "includedParticipants": 20,
+      "extraParticipantRate": 900,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "BUSINESS",
+      "location": "Online",
+      "durationHours": 4,
+      "preferredDate": "2026-04-15T11:00:00.000Z",
+      "startDate": "2026-04-15T11:00:00.000Z",
+      "endDate": "2026-04-15T15:00:00.000Z",
+      "level": "BEGINNER",
+      "categorySlug": "ai",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&auto=format&fit=crop",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&auto=format&fit=crop",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=1200&auto=format&fit=crop"
+      ],
+      "videoUrl": "https://videos.workshopmantra.com/workshops/applied-ai-product-teams-intro.mp4",
+      "media": [
+        {
+          "type": "IMAGE",
+          "role": "THUMBNAIL",
+          "url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "VIDEO",
+          "role": "INTRO",
+          "url": "https://videos.workshopmantra.com/workshops/applied-ai-product-teams-intro.mp4"
+        }
+      ],
+      "availability": {
+        "dayPreference": "BOTH",
+        "availableDays": [
+          "MONDAY",
+          "WEDNESDAY",
+          "SATURDAY"
+        ],
+        "preferredTimeSlots": [
+          "11:00 - 13:00",
+          "16:00 - 18:00"
+        ]
+      },
+      "sampleBookingPayloads": {
+        "institution": {
+          "requestedDate": "2026-04-22",
+          "requestedTime": "16:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Help product leads identify AI opportunities and define practical implementation roadmaps.",
+          "notes": "Need use cases for product, support, and internal ops teams.",
+          "teamSize": 18,
+          "organizationName": "SEA Group of Institutions",
+          "contactPersonName": "Priya Singh",
+          "contactPersonEmail": "priya.s@university.edu",
+          "contactPersonPhone": "+91-7654321098",
+          "designation": "Program Coordinator",
+          "sessionDetails": {
+            "mode": "online",
+            "online": {
+              "timezone": "Asia/Kolkata",
+              "platformPreference": "Microsoft Teams"
+            },
+            "offline": null
+          }
+        },
+        "individual": {
+          "requestedDate": "2026-04-19",
+          "requestedTime": "11:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Understand how to evaluate AI use cases in product roles.",
+          "notes": "Would like examples relevant to B2B SaaS and internal automation.",
+          "individualName": "Anjali Patel",
+          "individualEmail": "anjali.p@gmail.com",
+          "individualPhone": "+91-5432109876",
+          "sessionDetails": {
+            "mode": "online",
+            "online": {
+              "timezone": "Asia/Kolkata",
+              "platformPreference": "Zoom"
+            },
+            "offline": null
+          }
+        }
+      },
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-19T07:20:00.000Z",
+      "updatedAt": "2026-03-27T09:10:00.000Z"
+    },
+    {
+      "id": "wrk-104",
+      "smeProfileId": "2",
+      "userId": "6",
+      "name": "Machine Learning Model Lifecycle",
+      "description": "A technical deep dive into experiment tracking, deployment workflows, monitoring, and feedback loops for ML systems in production.",
+      "minPrice": 26000,
+      "maxPrice": 36000,
+      "audienceType": "TEAM",
+      "individualPrice": 0,
+      "teamPriceMin": 26000,
+      "teamPriceMax": 36000,
+      "includedParticipants": 22,
+      "extraParticipantRate": 1100,
+      "negotiable": false,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 7,
+      "preferredDate": "2026-05-03T10:00:00.000Z",
+      "startDate": "2026-05-03T10:00:00.000Z",
+      "endDate": "2026-05-03T17:00:00.000Z",
+      "level": "ADVANCED",
+      "categorySlug": "machine-learning",
+      "imageUrl": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=1200&auto=format&fit=crop",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=1200&auto=format&fit=crop",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1516321165247-4aa89a48be28?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=1200&auto=format&fit=crop"
+      ],
+      "videoUrl": "https://videos.workshopmantra.com/workshops/ml-model-lifecycle-intro.mp4",
+      "media": [
+        {
+          "type": "IMAGE",
+          "role": "THUMBNAIL",
+          "url": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1516321165247-4aa89a48be28?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "VIDEO",
+          "role": "INTRO",
+          "url": "https://videos.workshopmantra.com/workshops/ml-model-lifecycle-intro.mp4"
+        }
+      ],
+      "availability": {
+        "dayPreference": "WEEKDAY",
+        "availableDays": [
+          "MONDAY",
+          "TUESDAY",
+          "WEDNESDAY"
+        ],
+        "preferredTimeSlots": [
+          "09:00 - 11:00",
+          "11:00 - 13:00"
+        ]
+      },
+      "sampleBookingPayloads": {
+        "institution": {
+          "requestedDate": "2026-05-12",
+          "requestedTime": "09:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Train ML engineers on experiment tracking, deployment, and monitoring workflows.",
+          "notes": "Need hands-on examples using MLflow and monitoring checklists.",
+          "teamSize": 24,
+          "organizationName": "Netpy Technologies",
+          "contactPersonName": "Vikram Sharma",
+          "contactPersonEmail": "vikram.sharma@techcorp.com",
+          "contactPersonPhone": "+91-4321098765",
+          "designation": "Engineering Manager",
+          "sessionDetails": {
+            "mode": "online",
+            "online": {
+              "timezone": "Asia/Kolkata",
+              "platformPreference": "Google Meet"
+            },
+            "offline": null
+          }
+        }
+      },
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-17T12:00:00.000Z",
+      "updatedAt": "2026-03-28T12:25:00.000Z"
+    },
+    {
+      "id": "wrk-105",
+      "smeProfileId": "3",
+      "userId": "9",
+      "name": "React Performance and Architecture",
+      "description": "For frontend teams scaling React applications with component boundaries, rendering performance, state architecture, and maintainable patterns.",
+      "minPrice": 15000,
+      "maxPrice": 22000,
+      "audienceType": "BOTH",
+      "individualPrice": 2200,
+      "teamPriceMin": 15000,
+      "teamPriceMax": 22000,
+      "includedParticipants": 20,
+      "extraParticipantRate": 700,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 5,
+      "preferredDate": "2026-04-18T10:00:00.000Z",
+      "startDate": "2026-04-18T10:00:00.000Z",
+      "endDate": "2026-04-18T15:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "react",
+      "imageUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&auto=format&fit=crop",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&auto=format&fit=crop",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&auto=format&fit=crop"
+      ],
+      "videoUrl": "https://videos.workshopmantra.com/workshops/react-performance-architecture-intro.mp4",
+      "media": [
+        {
+          "type": "IMAGE",
+          "role": "THUMBNAIL",
+          "url": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "VIDEO",
+          "role": "INTRO",
+          "url": "https://videos.workshopmantra.com/workshops/react-performance-architecture-intro.mp4"
+        }
+      ],
+      "availability": {
+        "dayPreference": "BOTH",
+        "availableDays": [
+          "SATURDAY",
+          "SUNDAY",
+          "WEDNESDAY"
+        ],
+        "preferredTimeSlots": [
+          "11:00 - 13:00",
+          "19:00 - 21:00"
+        ]
+      },
+      "sampleBookingPayloads": {
+        "institution": {
+          "requestedDate": "2026-04-24",
+          "requestedTime": "14:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Improve frontend performance and architecture practices for product teams.",
+          "notes": "Please include hooks, rendering, and state partitioning examples.",
+          "teamSize": 16,
+          "organizationName": "New Horizon College of Engineering",
+          "contactPersonName": "Program Office",
+          "contactPersonEmail": "programs@nhce.edu",
+          "contactPersonPhone": "+91-8040000000",
+          "designation": "Placement and Training Cell",
+          "sessionDetails": {
+            "mode": "online",
+            "online": {
+              "timezone": "Asia/Kolkata",
+              "platformPreference": "Zoom"
+            },
+            "offline": null
+          }
+        },
+        "individual": {
+          "requestedDate": "2026-04-20",
+          "requestedTime": "19:00",
+          "timezone": "Asia/Kolkata",
+          "objective": "Strengthen React architecture knowledge for frontend work.",
+          "notes": "Would like examples on performance debugging and component structure.",
+          "individualName": "Rohit Gupta",
+          "individualEmail": "rohit.gupta@startup.io",
+          "individualPhone": "+91-2109876543",
+          "sessionDetails": {
+            "mode": "online",
+            "online": {
+              "timezone": "Asia/Kolkata",
+              "platformPreference": "Google Meet"
+            },
+            "offline": null
+          }
+        }
+      },
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-16T10:45:00.000Z",
+      "updatedAt": "2026-03-25T12:05:00.000Z"
+    },
+    {
+      "id": "wrk-106",
+      "smeProfileId": "3",
+      "userId": "9",
+      "name": "Node.js APIs at Scale",
+      "description": "A workshop on service design, async patterns, observability, and reliability practices for backend teams shipping Node.js APIs.",
+      "minPrice": 17000,
+      "maxPrice": 24000,
+      "audienceType": "TEAM",
+      "individualPrice": 0,
+      "teamPriceMin": 17000,
+      "teamPriceMax": 24000,
+      "includedParticipants": 18,
+      "extraParticipantRate": 850,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "TECHNICAL",
+      "location": "Pune",
+      "durationHours": 6,
+      "preferredDate": "2026-05-08T09:00:00.000Z",
+      "startDate": "2026-05-08T09:00:00.000Z",
+      "endDate": "2026-05-08T15:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "node-js",
+      "imageUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&auto=format&fit=crop",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&auto=format&fit=crop",
+      "galleryImages": [
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1200&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&auto=format&fit=crop"
+      ],
+      "videoUrl": "https://videos.workshopmantra.com/workshops/nodejs-apis-at-scale-intro.mp4",
+      "media": [
+        {
+          "type": "IMAGE",
+          "role": "THUMBNAIL",
+          "url": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "IMAGE",
+          "role": "GALLERY",
+          "url": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&auto=format&fit=crop"
+        },
+        {
+          "type": "VIDEO",
+          "role": "INTRO",
+          "url": "https://videos.workshopmantra.com/workshops/nodejs-apis-at-scale-intro.mp4"
+        }
+      ],
+      "availability": {
+        "dayPreference": "WEEKDAY",
+        "availableDays": [
+          "THURSDAY",
+          "FRIDAY"
+        ],
+        "preferredTimeSlots": [
+          "09:00 - 11:00",
+          "14:00 - 16:00",
+          "16:00 - 18:00"
+        ]
+      },
+      "sampleBookingPayloads": {
+        "institution": {
+          "requestedDate": "2026-05-14",
+          "requestedTime": "09:30",
+          "timezone": "Asia/Kolkata",
+          "objective": "Upskill backend engineers on Node.js architecture, APIs, and reliability practices.",
+          "notes": "Please include observability patterns and async debugging examples.",
+          "teamSize": 20,
+          "organizationName": "Cambridge Institute of Technology",
+          "contactPersonName": "Training Office",
+          "contactPersonEmail": "training@cit.edu",
+          "contactPersonPhone": "+91-8041111111",
+          "designation": "Department Coordinator",
+          "sessionDetails": {
+            "mode": "offline",
+            "online": null,
+            "offline": {
+              "street": "Academic Block 2, KR Puram Campus",
+              "city": "Pune",
+              "state": "Maharashtra",
+              "pincode": "411001",
+              "landmark": "Near main auditorium"
+            }
+          }
+        }
+      },
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-15T08:00:00.000Z",
+      "updatedAt": "2026-03-26T14:00:00.000Z"
+    },
+    {
+      "id": "wrk-107",
+      "smeProfileId": "4",
+      "userId": "12",
+      "name": "Cybersecurity Readiness for Growing Companies",
+      "description": "A leadership-focused security workshop covering practical risk assessment, incident response basics, access governance, and employee awareness.",
+      "minPrice": 24000,
+      "maxPrice": 34000,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "BUSINESS",
+      "location": "Hyderabad",
+      "durationHours": 5,
+      "startDate": "2026-04-20T10:30:00.000Z",
+      "endDate": "2026-04-20T15:30:00.000Z",
+      "level": "BEGINNER",
+      "categorySlug": "cybersecurity",
+      "imageUrl": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-18T09:00:00.000Z",
+      "updatedAt": "2026-03-27T11:45:00.000Z"
+    },
+    {
+      "id": "wrk-108",
+      "smeProfileId": "5",
+      "userId": "3",
+      "name": "Python for Data Analysis Teams",
+      "description": "A practical workshop for analysts and cross-functional teams covering Python data workflows, notebooks, automation, and reporting.",
+      "minPrice": 14000,
+      "maxPrice": 21000,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 4,
+      "startDate": "2026-04-10T13:00:00.000Z",
+      "endDate": "2026-04-10T17:00:00.000Z",
+      "level": "BEGINNER",
+      "categorySlug": "python",
+      "imageUrl": "https://images.unsplash.com/photo-1526379879527-8559ecfcaec0?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-14T09:00:00.000Z",
+      "updatedAt": "2026-03-23T17:30:00.000Z"
+    },
+    {
+      "id": "wrk-109",
+      "smeProfileId": "6",
+      "userId": "13",
+      "name": "Web3 Product Foundations",
+      "description": "An accessible introduction to blockchain product design, smart-contract use cases, token mechanics, and launch readiness for teams entering Web3.",
+      "minPrice": 21000,
+      "maxPrice": 30000,
+      "negotiable": false,
+      "mode": "ONLINE",
+      "type": "BUSINESS",
+      "location": "Online",
+      "durationHours": 4,
+      "startDate": "2026-05-15T11:00:00.000Z",
+      "endDate": "2026-05-15T15:00:00.000Z",
+      "level": "BEGINNER",
+      "categorySlug": "web3",
+      "imageUrl": "https://images.unsplash.com/photo-1639762681057-408e52192e55?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-13T16:00:00.000Z",
+      "updatedAt": "2026-03-26T09:20:00.000Z"
+    },
+    {
+      "id": "wrk-110",
+      "smeProfileId": "7",
+      "userId": "14",
+      "name": "UX Research to Product Decisions",
+      "description": "A collaborative workshop for design and product teams on user interviews, synthesis, prioritization, and turning insights into roadmap decisions.",
+      "minPrice": 16000,
+      "maxPrice": 23000,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "BUSINESS",
+      "location": "Delhi",
+      "durationHours": 5,
+      "startDate": "2026-04-22T10:00:00.000Z",
+      "endDate": "2026-04-22T15:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "ux-design",
+      "imageUrl": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-12T10:00:00.000Z",
+      "updatedAt": "2026-03-24T10:00:00.000Z"
+    },
+    {
+      "id": "wrk-111",
+      "smeProfileId": "8",
+      "userId": "15",
+      "name": "Digital Marketing Growth Sprint",
+      "description": "A metrics-driven growth workshop on channel prioritization, campaign loops, funnel experimentation, and team reporting practices.",
+      "minPrice": 15000,
+      "maxPrice": 24000,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "MARKETING",
+      "location": "Online",
+      "durationHours": 4,
+      "startDate": "2026-04-28T12:00:00.000Z",
+      "endDate": "2026-04-28T16:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "digital-marketing",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-11T08:30:00.000Z",
+      "updatedAt": "2026-03-22T11:40:00.000Z"
+    },
+    {
+      "id": "wrk-112",
+      "smeProfileId": "9",
+      "userId": "16",
+      "name": "Mobile Product Workshop for Cross-Platform Teams",
+      "description": "Covers product thinking, release planning, quality tradeoffs, and platform-specific design considerations for mobile teams.",
+      "minPrice": 19000,
+      "maxPrice": 27000,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "TECHNICAL",
+      "location": "Mumbai",
+      "durationHours": 6,
+      "startDate": "2026-05-05T10:00:00.000Z",
+      "endDate": "2026-05-05T16:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "android-development",
+      "imageUrl": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-10T14:15:00.000Z",
+      "updatedAt": "2026-03-21T09:10:00.000Z"
+    },
+    {
+      "id": "wrk-113",
+      "smeProfileId": "10",
+      "userId": "17",
+      "name": "SQL Performance for Analytics and Product Teams",
+      "description": "A hands-on workshop on query tuning, indexing strategy, data modeling basics, and practical debugging for reporting workloads.",
+      "minPrice": 15500,
+      "maxPrice": 22000,
+      "negotiable": false,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 5,
+      "startDate": "2026-04-17T11:00:00.000Z",
+      "endDate": "2026-04-17T16:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "sql",
+      "imageUrl": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-09T15:40:00.000Z",
+      "updatedAt": "2026-03-20T12:20:00.000Z"
+    },
+    {
+      "id": "wrk-114",
+      "smeProfileId": "11",
+      "userId": "18",
+      "name": "Agile Delivery for Scaling Teams",
+      "description": "A workshop for delivery leads and managers on sprint design, planning quality, stakeholder communication, and healthy team rituals.",
+      "minPrice": 17500,
+      "maxPrice": 26000,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "BUSINESS",
+      "location": "Chennai",
+      "durationHours": 5,
+      "startDate": "2026-05-12T09:30:00.000Z",
+      "endDate": "2026-05-12T14:30:00.000Z",
+      "level": "BEGINNER",
+      "categorySlug": "agile",
+      "imageUrl": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-08T09:30:00.000Z",
+      "updatedAt": "2026-03-19T15:00:00.000Z"
+    },
+    {
+      "id": "wrk-115",
+      "smeProfileId": "12",
+      "userId": "19",
+      "name": "IoT Prototyping for Product Innovators",
+      "description": "An exploratory workshop on embedded systems, connected device workflows, hardware constraints, and pilot planning for innovation teams.",
+      "minPrice": 23000,
+      "maxPrice": 31000,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "TECHNICAL",
+      "location": "Bangalore",
+      "durationHours": 7,
+      "startDate": "2026-05-18T09:00:00.000Z",
+      "endDate": "2026-05-18T16:00:00.000Z",
+      "level": "ADVANCED",
+      "categorySlug": "iot",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&auto=format&fit=crop",
+      "status": "PUBLISHED",
+      "createdAt": "2026-03-07T13:00:00.000Z",
+      "updatedAt": "2026-03-18T10:45:00.000Z"
+    },
+    {
+      "id": "wrk-116",
+      "smeProfileId": "13",
+      "userId": "20",
+      "name": "DevSecOps Implementation Blueprint",
+      "description": "A structured workshop on shift-left security, pipeline controls, secrets management, and practical rollout planning for engineering organizations.",
+      "minPrice": 24000,
+      "maxPrice": 33000,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 6,
+      "startDate": "2026-05-20T10:30:00.000Z",
+      "endDate": "2026-05-20T16:30:00.000Z",
+      "level": "ADVANCED",
+      "categorySlug": "devsecops",
+      "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&auto=format&fit=crop",
+      "status": "APPROVED",
+      "createdAt": "2026-03-26T10:00:00.000Z",
+      "updatedAt": "2026-04-07T15:02:41.357Z",
+      "adminNote": null
+    },
+    {
+      "id": "wrk-117",
+      "smeProfileId": "14",
+      "userId": "21",
+      "name": "Product Strategy for E-commerce Teams",
+      "description": "A workshop on roadmap framing, experimentation priorities, merchandising decisions, and retention metrics for digital commerce teams.",
+      "minPrice": 18000,
+      "maxPrice": 26000,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "BUSINESS",
+      "location": "Online",
+      "durationHours": 4,
+      "startDate": "2026-05-22T11:00:00.000Z",
+      "endDate": "2026-05-22T15:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "product-strategy",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&auto=format&fit=crop",
+      "status": "APPROVED",
+      "createdAt": "2026-03-26T12:00:00.000Z",
+      "updatedAt": "2026-04-07T15:02:37.146Z",
+      "adminNote": null
+    },
+    {
+      "id": "wrk-118",
+      "smeProfileId": "15",
+      "userId": "22",
+      "name": "Unity Game Systems Workshop",
+      "description": "Build gameplay systems, structure scenes, and plan iteration loops with a workshop aimed at aspiring and intermediate game teams.",
+      "minPrice": 17000,
+      "maxPrice": 24500,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 5,
+      "startDate": "2026-05-28T12:00:00.000Z",
+      "endDate": "2026-05-28T17:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "unity",
+      "imageUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1200&auto=format&fit=crop",
+      "status": "REJECTED",
+      "createdAt": "2026-03-27T09:15:00.000Z",
+      "updatedAt": "2026-04-07T15:02:34.760Z",
+      "adminNote": null
+    },
+    {
+      "id": "wrk-119",
+      "smeProfileId": "16",
+      "userId": "23",
+      "name": "Big Data Pipeline Fundamentals",
+      "description": "An engineering workshop on batch and streaming pipelines, job orchestration, observability, and production data quality guardrails.",
+      "minPrice": 21000,
+      "maxPrice": 29000,
+      "negotiable": true,
+      "mode": "OFFLINE",
+      "type": "TECHNICAL",
+      "location": "Delhi",
+      "durationHours": 6,
+      "startDate": "2026-06-02T09:30:00.000Z",
+      "endDate": "2026-06-02T15:30:00.000Z",
+      "level": "ADVANCED",
+      "categorySlug": "big-data",
+      "imageUrl": "https://images.unsplash.com/photo-1518186233392-c232efbf2373?w=1200&auto=format&fit=crop",
+      "status": "APPROVED",
+      "createdAt": "2026-03-27T10:30:00.000Z",
+      "updatedAt": "2026-04-07T15:02:34.305Z",
+      "adminNote": null
+    },
+    {
+      "id": "wrk-120",
+      "smeProfileId": "17",
+      "userId": "24",
+      "name": "Test Automation Strategy Workshop",
+      "description": "A workshop for QA and engineering leaders focused on automation ROI, test portfolio design, flaky test control, and release confidence.",
+      "minPrice": 16000,
+      "maxPrice": 23500,
+      "negotiable": true,
+      "mode": "ONLINE",
+      "type": "TECHNICAL",
+      "location": "Online",
+      "durationHours": 4,
+      "startDate": "2026-05-30T11:00:00.000Z",
+      "endDate": "2026-05-30T15:00:00.000Z",
+      "level": "INTERMEDIATE",
+      "categorySlug": "test-automation",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&auto=format&fit=crop",
+      "status": "REJECTED",
+      "createdAt": "2026-03-25T09:00:00.000Z",
+      "updatedAt": "2026-03-29T09:20:00.000Z"
+    }
+  ],
+  "smeProfiles": [
+    {
+      "id": 1,
+      "userId": 3,
+      "headline": "Senior Cloud Architect & DevOps Expert",
+      "bio": "12+ years of experience in cloud computing and DevOps. Worked with Fortune 500 companies to migrate their infrastructure to cloud. Specialized in AWS, Azure, and Kubernetes. Based in Bangalore, India.",
+      "experienceYears": 12,
+      "linkedinUrl": "https://linkedin.com/in/anjalinair",
+      "resumeUrl": "https://resumes.workshopmantra.com/anjali-nair.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.8,
+      "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/anjali-intro.mp4"
+    },
+    {
+      "id": 2,
+      "userId": 6,
+      "headline": "AI & Machine Learning Specialist",
+      "bio": "PhD in Machine Learning from IIT Bombay. 10+ years of experience in developing AI solutions for healthcare and finance. Published author of 25+ research papers. Based in Mumbai, India.",
+      "experienceYears": 10,
+      "linkedinUrl": "https://linkedin.com/in/rajeshkumar",
+      "resumeUrl": "https://resumes.workshopmantra.com/rajesh-kumar.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.9,
+      "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/rajesh-intro.mp4"
+    },
+    {
+      "id": 3,
+      "userId": 9,
+      "headline": "Full-Stack Developer & React Expert",
+      "bio": "8+ years of experience in web development. Expert in React, Node.js, and modern JavaScript frameworks. Built scalable applications for startups and enterprises. Based in Pune, India.",
+      "experienceYears": 8,
+      "linkedinUrl": "https://linkedin.com/in/snehareddy",
+      "resumeUrl": "https://resumes.workshopmantra.com/sneha-reddy.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.7,
+      "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/sneha-intro.mp4"
+    },
+    {
+      "id": 4,
+      "userId": 12,
+      "headline": "Cybersecurity & Ethical Hacking Expert",
+      "bio": "15+ years in cybersecurity. Certified ethical hacker and security consultant. Helped 100+ companies secure their digital infrastructure. Based in Hyderabad, India.",
+      "experienceYears": 15,
+      "linkedinUrl": "https://linkedin.com/in/arjunmehta",
+      "resumeUrl": "https://resumes.workshopmantra.com/arjun-mehta.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.6,
+      "profileImage": "https://images.unsplash.com/photo-1500648767791-00dc993a8e6e?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/arjun-intro.mp4"
+    },
+    {
+      "id": 5,
+      "userId": 3,
+      "headline": "Data Science & Python Expert",
+      "bio": "Expert in data analysis, machine learning, and Python programming. Conducted 200+ workshops on data science and analytics. Based in Delhi, India.",
+      "experienceYears": 10,
+      "linkedinUrl": "https://linkedin.com/in/anjalinair",
+      "resumeUrl": "https://resumes.workshopmantra.com/anjali-nair-data.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.8,
+      "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/anjali-data.mp4"
+    },
+    {
+      "id": 6,
+      "userId": 13,
+      "headline": "Blockchain & Cryptocurrency Expert",
+      "bio": "7+ years in blockchain technology and cryptocurrency development. Expert in Ethereum smart contracts, DeFi protocols, and Web3 applications. Based in Chennai, India.",
+      "experienceYears": 7,
+      "linkedinUrl": "https://linkedin.com/in/vikramchandran",
+      "resumeUrl": "https://resumes.workshopmantra.com/vikram-chandran.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.7,
+      "profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/vikram-intro.mp4"
+    },
+    {
+      "id": 7,
+      "userId": 14,
+      "headline": "UX/UI Design & Product Strategy Expert",
+      "bio": "9+ years in user experience design and product strategy. Led design teams at major tech companies. Specialized in mobile app design and design thinking. Based in Bangalore, India.",
+      "experienceYears": 9,
+      "linkedinUrl": "https://linkedin.com/in/kavyareddy",
+      "resumeUrl": "https://resumes.workshopmantra.com/kavya-reddy.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.8,
+      "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/kavya-intro.mp4"
+    },
+    {
+      "id": 8,
+      "userId": 15,
+      "headline": "Digital Marketing & Growth Hacking Specialist",
+      "bio": "6+ years in digital marketing, SEO, and growth strategies. Helped 50+ startups scale their user acquisition and revenue. Based in Mumbai, India.",
+      "experienceYears": 6,
+      "linkedinUrl": "https://linkedin.com/in/rohitsharma",
+      "resumeUrl": "https://resumes.workshopmantra.com/rohit-sharma.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.5,
+      "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/rohit-intro.mp4"
+    },
+    {
+      "id": 9,
+      "userId": 16,
+      "headline": "Mobile App Development (iOS & Android) Expert",
+      "bio": "10+ years in mobile app development. Expert in Swift, Kotlin, React Native, and Flutter. Published 25+ apps on App Store and Play Store. Based in Pune, India.",
+      "experienceYears": 10,
+      "linkedinUrl": "https://linkedin.com/in/priyapatel",
+      "resumeUrl": "https://resumes.workshopmantra.com/priya-patel.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.6,
+      "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/priya-intro.mp4"
+    },
+    {
+      "id": 10,
+      "userId": 17,
+      "headline": "Database Architecture & SQL Expert",
+      "bio": "11+ years in database design and optimization. Expert in SQL, NoSQL, and distributed database systems. Worked with large-scale enterprise databases. Based in Hyderabad, India.",
+      "experienceYears": 11,
+      "linkedinUrl": "https://linkedin.com/in/sureshgupta",
+      "resumeUrl": "https://resumes.workshopmantra.com/suresh-gupta.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.4,
+      "profileImage": "https://images.unsplash.com/photo-1500648767791-00dc993a8e6e?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/suresh-intro.mp4"
+    },
+    {
+      "id": 11,
+      "userId": 18,
+      "headline": "Agile & Scrum Framework Expert",
+      "bio": "8+ years in agile methodologies and project management. Certified Scrum Master and Product Owner. Transformed 30+ teams to agile practices. Based in Delhi, India.",
+      "experienceYears": 8,
+      "linkedinUrl": "https://linkedin.com/in/namratajoshi",
+      "resumeUrl": "https://resumes.workshopmantra.com/namrata-joshi.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.7,
+      "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/namrata-intro.mp4"
+    },
+    {
+      "id": 12,
+      "userId": 19,
+      "headline": "IoT & Embedded Systems Expert",
+      "bio": "9+ years in IoT development and embedded systems. Expert in Arduino, Raspberry Pi, and industrial IoT solutions. Based in Bangalore, India.",
+      "experienceYears": 9,
+      "linkedinUrl": "https://linkedin.com/in/karthiknair",
+      "resumeUrl": "https://resumes.workshopmantra.com/karthik-nair.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.5,
+      "profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/karthik-intro.mp4"
+    },
+    {
+      "id": 13,
+      "userId": 20,
+      "headline": "DevSecOps & Security Automation Expert",
+      "bio": "7+ years in DevSecOps practices. Expert in integrating security into CI/CD pipelines and automated security testing. Based in Chennai, India.",
+      "experienceYears": 7,
+      "linkedinUrl": "https://linkedin.com/in/anandkumar",
+      "resumeUrl": "https://resumes.workshopmantra.com/anand-kumar.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.6,
+      "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/anand-intro.mp4"
+    },
+    {
+      "id": 14,
+      "userId": 21,
+      "headline": "E-commerce & Platform Development Expert",
+      "bio": "10+ years in e-commerce platform development. Expert in Shopify, Magento, and custom e-commerce solutions. Based in Mumbai, India.",
+      "experienceYears": 10,
+      "linkedinUrl": "https://linkedin.com/in/deepikasingh",
+      "resumeUrl": "https://resumes.workshopmantra.com/deepika-singh.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.8,
+      "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/deepika-intro.mp4"
+    },
+    {
+      "id": 15,
+      "userId": 22,
+      "headline": "Game Development & Unity Expert",
+      "bio": "6+ years in game development. Expert in Unity, C#, and mobile game development. Published 15+ games with over 1M downloads. Based in Pune, India.",
+      "experienceYears": 6,
+      "linkedinUrl": "https://linkedin.com/in/rahulverma",
+      "resumeUrl": "https://resumes.workshopmantra.com/rahul-verma.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.4,
+      "profileImage": "https://images.unsplash.com/photo-1500648767791-00dc993a8e6e?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/rahul-intro.mp4"
+    },
+    {
+      "id": 16,
+      "userId": 23,
+      "headline": "Big Data & Hadoop Expert",
+      "bio": "9+ years in big data technologies. Expert in Hadoop, Spark, and distributed data processing. Based in Hyderabad, India.",
+      "experienceYears": 9,
+      "linkedinUrl": "https://linkedin.com/in/preetisharma",
+      "resumeUrl": "https://resumes.workshopmantra.com/preeti-sharma.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.5,
+      "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/preeti-intro.mp4"
+    },
+    {
+      "id": 17,
+      "userId": 24,
+      "headline": "Test Automation & QA Expert",
+      "bio": "8+ years in software testing and quality assurance. Expert in Selenium, Cypress, and test automation frameworks. Based in Delhi, India.",
+      "experienceYears": 8,
+      "linkedinUrl": "https://linkedin.com/in/vijaykumar",
+      "resumeUrl": "https://resumes.workshopmantra.com/vijay-kumar.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.3,
+      "profileImage": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/vijay-intro.mp4"
+    },
+    {
+      "id": 18,
+      "userId": 25,
+      "headline": "Cloud Native & Kubernetes Expert",
+      "bio": "7+ years in cloud-native technologies. Expert in Kubernetes, Docker, and microservices architecture. Based in Bangalore, India.",
+      "experienceYears": 7,
+      "linkedinUrl": "https://linkedin.com/in/sonalkapoor",
+      "resumeUrl": "https://resumes.workshopmantra.com/sonal-kapoor.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.6,
+      "profileImage": "https://images.unsplash.com/photo-1494790108755-2616b612b6ad?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/sonal-intro.mp4"
+    },
+    {
+      "id": 19,
+      "userId": 26,
+      "headline": "API Development & Integration Expert",
+      "bio": "9+ years in API design and development. Expert in RESTful APIs, GraphQL, and system integration. Based in Mumbai, India.",
+      "experienceYears": 9,
+      "linkedinUrl": "https://linkedin.com/in/abhishekmishra",
+      "resumeUrl": "https://resumes.workshopmantra.com/abhishek-mishra.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.7,
+      "profileImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/abhishek-intro.mp4"
+    },
+    {
+      "id": 20,
+      "userId": 27,
+      "headline": "Leadership & Team Development Expert",
+      "bio": "12+ years in leadership development and team building. Executive coach with Fortune 100 experience. Based in Delhi, India.",
+      "experienceYears": 12,
+      "linkedinUrl": "https://linkedin.com/in/rashmisingh",
+      "resumeUrl": "https://resumes.workshopmantra.com/rashmi-singh.pdf",
+      "verificationStatus": "verified",
+      "rating": 4.9,
+      "profileImage": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&auto=format&fit=crop&crop=face",
+      "sampleVideoUrl": "https://videos.workshopmantra.com/sme/rashmi-intro.mp4"
+    }
+  ],
+  "smeTopics": [
+    {
+      "id": 4,
+      "smeId": 2,
+      "topicId": 4
+    },
+    {
+      "id": 5,
+      "smeId": 2,
+      "topicId": 5
+    },
+    {
+      "id": 6,
+      "smeId": 3,
+      "topicId": 1
+    },
+    {
+      "id": 7,
+      "smeId": 3,
+      "topicId": 6
+    },
+    {
+      "id": 8,
+      "smeId": 3,
+      "topicId": 9
+    },
+    {
+      "id": 9,
+      "smeId": 4,
+      "topicId": 8
+    },
+    {
+      "id": 10,
+      "smeId": 5,
+      "topicId": 5
+    },
+    {
+      "id": 11,
+      "smeId": 5,
+      "topicId": 7
+    },
+    {
+      "id": 12,
+      "smeId": 2,
+      "topicId": 7
+    },
+    {
+      "id": 13,
+      "smeId": 6,
+      "topicId": 11
+    },
+    {
+      "id": 14,
+      "smeId": 6,
+      "topicId": 12
+    },
+    {
+      "id": 15,
+      "smeId": 7,
+      "topicId": 13
+    },
+    {
+      "id": 16,
+      "smeId": 7,
+      "topicId": 14
+    },
+    {
+      "id": 17,
+      "smeId": 8,
+      "topicId": 15
+    },
+    {
+      "id": 18,
+      "smeId": 8,
+      "topicId": 16
+    },
+    {
+      "id": 19,
+      "smeId": 9,
+      "topicId": 17
+    },
+    {
+      "id": 20,
+      "smeId": 9,
+      "topicId": 18
+    },
+    {
+      "id": 21,
+      "smeId": 10,
+      "topicId": 9
+    },
+    {
+      "id": 22,
+      "smeId": 10,
+      "topicId": 19
+    },
+    {
+      "id": 23,
+      "smeId": 11,
+      "topicId": 20
+    },
+    {
+      "id": 24,
+      "smeId": 11,
+      "topicId": 21
+    },
+    {
+      "id": 25,
+      "smeId": 12,
+      "topicId": 22
+    },
+    {
+      "id": 26,
+      "smeId": 12,
+      "topicId": 23
+    },
+    {
+      "id": 27,
+      "smeId": 13,
+      "topicId": 24
+    },
+    {
+      "id": 28,
+      "smeId": 13,
+      "topicId": 8
+    },
+    {
+      "id": 29,
+      "smeId": 14,
+      "topicId": 25
+    },
+    {
+      "id": 30,
+      "smeId": 14,
+      "topicId": 26
+    },
+    {
+      "id": 31,
+      "smeId": 15,
+      "topicId": 27
+    },
+    {
+      "id": 32,
+      "smeId": 15,
+      "topicId": 28
+    },
+    {
+      "id": 33,
+      "smeId": 16,
+      "topicId": 29
+    },
+    {
+      "id": 34,
+      "smeId": 16,
+      "topicId": 30
+    },
+    {
+      "id": 35,
+      "smeId": 17,
+      "topicId": 31
+    },
+    {
+      "id": 36,
+      "smeId": 17,
+      "topicId": 32
+    },
+    {
+      "id": 37,
+      "smeId": 18,
+      "topicId": 33
+    },
+    {
+      "id": 38,
+      "smeId": 18,
+      "topicId": 34
+    },
+    {
+      "id": 39,
+      "smeId": 19,
+      "topicId": 35
+    },
+    {
+      "id": 40,
+      "smeId": 19,
+      "topicId": 36
+    },
+    {
+      "id": 41,
+      "smeId": 20,
+      "topicId": 37
+    },
+    {
+      "id": 42,
+      "smeId": 20,
+      "topicId": 38
+    },
+    {
+      "id": 43,
+      "smeId": 1,
+      "topicId": 2
+    },
+    {
+      "id": 44,
+      "smeId": 1,
+      "topicId": 3
+    },
+    {
+      "id": 45,
+      "smeId": 1,
+      "topicId": 10
+    },
+    {
+      "id": 46,
+      "smeId": 1,
+      "topicId": 1
+    },
+    {
+      "id": 47,
+      "smeId": 1,
+      "topicId": 6
+    },
+    {
+      "id": 48,
+      "smeId": 1,
+      "topicId": 8
+    }
+  ],
+  "topics": [
+    {
+      "id": 1,
+      "name": "React",
+      "description": "Modern React development including hooks, context, and best practices"
+    },
+    {
+      "id": 2,
+      "name": "DevOps",
+      "description": "CI/CD pipelines, containerization, and infrastructure as code"
+    },
+    {
+      "id": 3,
+      "name": "Cloud Computing",
+      "description": "AWS, Azure, and Google Cloud platform services and architecture"
+    },
+    {
+      "id": 4,
+      "name": "AI",
+      "description": "Artificial Intelligence fundamentals and applications"
+    },
+    {
+      "id": 5,
+      "name": "Machine Learning",
+      "description": "ML algorithms, model training, and deployment strategies"
+    },
+    {
+      "id": 6,
+      "name": "Node.js",
+      "description": "Server-side JavaScript development and API design"
+    },
+    {
+      "id": 7,
+      "name": "Python",
+      "description": "Python programming for data science and web development"
+    },
+    {
+      "id": 8,
+      "name": "Cybersecurity",
+      "description": "Network security, ethical hacking, and security best practices"
+    },
+    {
+      "id": 9,
+      "name": "MongoDB",
+      "description": "NoSQL database design and management"
+    },
+    {
+      "id": 10,
+      "name": "Docker",
+      "description": "Containerization and orchestration with Docker"
+    },
+    {
+      "id": 11,
+      "name": "Blockchain",
+      "description": "Blockchain technology, smart contracts, and cryptocurrency development"
+    },
+    {
+      "id": 12,
+      "name": "Web3",
+      "description": "Web3 development, DeFi protocols, and decentralized applications"
+    },
+    {
+      "id": 13,
+      "name": "UX Design",
+      "description": "User experience design, user research, and design thinking"
+    },
+    {
+      "id": 14,
+      "name": "UI Design",
+      "description": "User interface design, visual design, and design systems"
+    },
+    {
+      "id": 15,
+      "name": "Digital Marketing",
+      "description": "Digital marketing strategies, SEO, and growth hacking"
+    },
+    {
+      "id": 16,
+      "name": "Growth Hacking",
+      "description": "Growth strategies, user acquisition, and revenue optimization"
+    },
+    {
+      "id": 17,
+      "name": "iOS Development",
+      "description": "iOS app development with Swift and UIKit"
+    },
+    {
+      "id": 18,
+      "name": "Android Development",
+      "description": "Android app development with Kotlin and Jetpack Compose"
+    },
+    {
+      "id": 19,
+      "name": "SQL",
+      "description": "SQL database design, optimization, and administration"
+    },
+    {
+      "id": 20,
+      "name": "Agile",
+      "description": "Agile methodologies, Scrum framework, and project management"
+    },
+    {
+      "id": 21,
+      "name": "Scrum",
+      "description": "Scrum framework, sprint planning, and agile coaching"
+    },
+    {
+      "id": 22,
+      "name": "IoT",
+      "description": "Internet of Things, embedded systems, and sensor networks"
+    },
+    {
+      "id": 23,
+      "name": "Embedded Systems",
+      "description": "Embedded programming, microcontrollers, and hardware design"
+    },
+    {
+      "id": 24,
+      "name": "DevSecOps",
+      "description": "Security automation, DevSecOps practices, and secure coding"
+    },
+    {
+      "id": 25,
+      "name": "E-commerce",
+      "description": "E-commerce platform development and online retail solutions"
+    },
+    {
+      "id": 26,
+      "name": "Product Strategy",
+      "description": "Product development strategy, roadmapping, and market analysis"
+    },
+    {
+      "id": 27,
+      "name": "Game Development",
+      "description": "Game development with Unity, C#, and mobile gaming"
+    },
+    {
+      "id": 28,
+      "name": "Unity",
+      "description": "Unity engine, 3D game development, and game design"
+    },
+    {
+      "id": 29,
+      "name": "Big Data",
+      "description": "Big data technologies, data processing, and analytics"
+    },
+    {
+      "id": 30,
+      "name": "Hadoop",
+      "description": "Hadoop ecosystem, distributed computing, and data engineering"
+    },
+    {
+      "id": 31,
+      "name": "Test Automation",
+      "description": "Automated testing, test frameworks, and quality assurance"
+    },
+    {
+      "id": 32,
+      "name": "QA Testing",
+      "description": "Quality assurance, manual testing, and test management"
+    },
+    {
+      "id": 33,
+      "name": "Kubernetes",
+      "description": "Kubernetes orchestration, container management, and microservices"
+    },
+    {
+      "id": 34,
+      "name": "Cloud Native",
+      "description": "Cloud-native architecture, microservices, and distributed systems"
+    },
+    {
+      "id": 35,
+      "name": "API Development",
+      "description": "RESTful API design, GraphQL, and system integration"
+    },
+    {
+      "id": 36,
+      "name": "System Integration",
+      "description": "Enterprise integration, API management, and system architecture"
+    },
+    {
+      "id": 37,
+      "name": "Leadership",
+      "description": "Leadership development, team management, and executive coaching"
+    },
+    {
+      "id": 38,
+      "name": "Team Development",
+      "description": "Team building, collaboration, and organizational development"
+    }
+  ],
+  "workshopRequests": [
+    {
+      "id": 1,
+      "requesterId": 1,
+      "smeId": 1,
+      "topicId": 2,
+      "description": "Need DevOps workshop for our development team. Focus on CI/CD pipelines and containerization using Docker and Kubernetes.",
+      "audienceSize": 25,
+      "location": "Bangalore, India",
+      "preferredDate": "2024-03-15T09:00:00Z",
+      "durationHours": 8,
+      "budget": 50000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 2,
+      "requesterId": 2,
+      "smeId": 2,
+      "topicId": 4,
+      "description": "Introduction to AI workshop for beginners. Cover basic concepts and practical applications.",
+      "audienceSize": 15,
+      "location": "Online",
+      "preferredDate": "2024-03-20T14:00:00Z",
+      "durationHours": 4,
+      "budget": 15000,
+      "status": "pending",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 3,
+      "requesterId": 5,
+      "smeId": 3,
+      "topicId": 1,
+      "description": "Advanced React workshop for computer science students. Include hooks, state management, and performance optimization.",
+      "audienceSize": 40,
+      "location": "Mumbai, India",
+      "preferredDate": "2024-03-25T10:00:00Z",
+      "durationHours": 6,
+      "budget": 35000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 4,
+      "requesterId": 4,
+      "smeId": 4,
+      "topicId": 8,
+      "description": "Cybersecurity awareness workshop for startup team. Focus on common threats and prevention strategies.",
+      "audienceSize": 20,
+      "location": "Pune, India",
+      "preferredDate": "2024-04-01T13:00:00Z",
+      "durationHours": 4,
+      "budget": 20000,
+      "status": "pending",
+      "imageUrl": "https://images.unsplash.com/photo-1550745165-9bd0fd71e7dd?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 5,
+      "requesterId": 8,
+      "smeId": 2,
+      "topicId": 5,
+      "description": "Machine Learning fundamentals for our data team. Include supervised and unsupervised learning algorithms.",
+      "audienceSize": 30,
+      "location": "Hyderabad, India",
+      "preferredDate": "2024-04-05T09:00:00Z",
+      "durationHours": 8,
+      "budget": 60000,
+      "status": "rejected",
+      "imageUrl": "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 6,
+      "requesterId": 7,
+      "smeId": 5,
+      "topicId": 7,
+      "description": "Python for data science workshop. Include pandas, numpy, and data visualization.",
+      "audienceSize": 12,
+      "location": "Online",
+      "preferredDate": "2024-04-10T15:00:00Z",
+      "durationHours": 6,
+      "budget": 18000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 7,
+      "requesterId": 1,
+      "smeId": 6,
+      "topicId": 11,
+      "description": "Blockchain fundamentals workshop for fintech team. Cover smart contracts and decentralized applications.",
+      "audienceSize": 18,
+      "location": "Bangalore, India",
+      "preferredDate": "2024-04-12T10:00:00Z",
+      "durationHours": 6,
+      "budget": 45000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 8,
+      "requesterId": 5,
+      "smeId": 7,
+      "topicId": 13,
+      "description": "UX Design thinking workshop for product team. Include user research and design principles.",
+      "audienceSize": 22,
+      "location": "Mumbai, India",
+      "preferredDate": "2024-04-15T14:00:00Z",
+      "durationHours": 5,
+      "budget": 32000,
+      "status": "pending",
+      "imageUrl": "https://images.unsplash.com/photo-1559028006-448665bd7c7f?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 9,
+      "requesterId": 8,
+      "smeId": 8,
+      "topicId": 15,
+      "description": "Digital marketing strategies workshop for marketing team. Cover SEO, social media, and growth hacking.",
+      "audienceSize": 16,
+      "location": "Online",
+      "preferredDate": "2024-04-18T11:00:00Z",
+      "durationHours": 4,
+      "budget": 25000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 10,
+      "requesterId": 4,
+      "smeId": 9,
+      "topicId": 17,
+      "description": "Mobile app development workshop. Include iOS and Android development basics.",
+      "audienceSize": 28,
+      "location": "Pune, India",
+      "preferredDate": "2024-04-20T09:00:00Z",
+      "durationHours": 7,
+      "budget": 42000,
+      "status": "pending",
+      "imageUrl": "https://images.unsplash.com/photo-1512941937409-a4a0115b9e1c?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 11,
+      "requesterId": 2,
+      "smeId": 10,
+      "topicId": 19,
+      "description": "Advanced SQL and database optimization workshop for backend team.",
+      "audienceSize": 14,
+      "location": "Online",
+      "preferredDate": "2024-04-22T13:00:00Z",
+      "durationHours": 5,
+      "budget": 28000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1544381916-0cf758f9a1b8?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 12,
+      "requesterId": 7,
+      "smeId": 11,
+      "topicId": 20,
+      "description": "Agile and Scrum framework workshop for project management team.",
+      "audienceSize": 20,
+      "location": "Delhi, India",
+      "preferredDate": "2024-04-25T10:00:00Z",
+      "durationHours": 6,
+      "budget": 38000,
+      "status": "pending",
+      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 13,
+      "requesterId": 1,
+      "smeId": 12,
+      "topicId": 22,
+      "description": "IoT and embedded systems workshop for engineering team.",
+      "audienceSize": 24,
+      "location": "Bangalore, India",
+      "preferredDate": "2024-04-28T14:00:00Z",
+      "durationHours": 8,
+      "budget": 55000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 14,
+      "requesterId": 5,
+      "smeId": 13,
+      "topicId": 24,
+      "description": "DevSecOps and security automation workshop for DevOps team.",
+      "audienceSize": 18,
+      "location": "Mumbai, India",
+      "preferredDate": "2024-04-30T11:00:00Z",
+      "durationHours": 6,
+      "budget": 40000,
+      "status": "pending",
+      "imageUrl": "https://images.unsplash.com/photo-1550745165-9bd0fd71e7dd?w=800&auto=format&fit=crop"
+    },
+    {
+      "id": 15,
+      "requesterId": 8,
+      "smeId": 14,
+      "topicId": 25,
+      "description": "E-commerce platform development workshop for web development team.",
+      "audienceSize": 26,
+      "location": "Hyderabad, India",
+      "preferredDate": "2024-05-02T09:00:00Z",
+      "durationHours": 7,
+      "budget": 48000,
+      "status": "accepted",
+      "imageUrl": "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&auto=format&fit=crop"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "requestId": 1,
+      "smeId": 1,
+      "institutionId": 1,
+      "bookingDate": "2024-03-15T09:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "requestId": 3,
+      "smeId": 3,
+      "institutionId": 5,
+      "bookingDate": "2024-03-25T10:00:00Z",
+      "status": "confirmed"
+    },
+    {
+      "id": 3,
+      "requestId": 6,
+      "smeId": 5,
+      "institutionId": 7,
+      "bookingDate": "2024-04-10T15:00:00Z",
+      "status": "completed"
+    },
+    {
+      "id": 4,
+      "requestId": 2,
+      "smeId": 2,
+      "institutionId": 2,
+      "bookingDate": "2024-03-20T14:00:00Z",
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "requestId": 4,
+      "smeId": 4,
+      "institutionId": 4,
+      "bookingDate": "2024-04-01T13:00:00Z",
+      "status": "cancelled"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "bookingId": 1,
+      "payerId": 1,
+      "amount": 50000,
+      "currency": "INR",
+      "status": "paid",
+      "transactionId": "TXN_1234567890"
+    },
+    {
+      "id": 2,
+      "bookingId": 2,
+      "payerId": 5,
+      "amount": 35000,
+      "currency": "INR",
+      "status": "paid",
+      "transactionId": "TXN_1234567891"
+    },
+    {
+      "id": 3,
+      "bookingId": 3,
+      "payerId": 7,
+      "amount": 18000,
+      "currency": "INR",
+      "status": "paid",
+      "transactionId": "TXN_1234567892"
+    },
+    {
+      "id": 4,
+      "bookingId": 4,
+      "payerId": 2,
+      "amount": 15000,
+      "currency": "INR",
+      "status": "pending",
+      "transactionId": "TXN_1234567893"
+    },
+    {
+      "id": 5,
+      "bookingId": 5,
+      "payerId": 4,
+      "amount": 20000,
+      "currency": "INR",
+      "status": "failed",
+      "transactionId": "TXN_1234567894"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "bookingId": 3,
+      "reviewerId": 7,
+      "rating": 5,
+      "reviewText": "Excellent workshop! The instructor was very knowledgeable and explained complex concepts in a simple way. The hands-on exercises were particularly helpful.",
+      "createdAt": "2024-04-11T10:30:00Z"
+    },
+    {
+      "id": 2,
+      "bookingId": 1,
+      "reviewerId": 1,
+      "rating": 4,
+      "reviewText": "Great content and delivery. The workshop covered all important DevOps concepts. Would have liked more hands-on time with Kubernetes.",
+      "createdAt": "2024-03-16T14:20:00Z"
+    },
+    {
+      "id": 3,
+      "bookingId": 2,
+      "reviewerId": 5,
+      "rating": 5,
+      "reviewText": "Perfect for our students! The React workshop was well-structured and the instructor was very patient with beginners.",
+      "createdAt": "2024-03-26T11:15:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Booking Confirmed",
+      "message": "Your DevOps workshop booking has been confirmed for March 15, 2024.",
+      "isRead": true,
+      "createdAt": "2024-03-01T10:00:00Z",
+      "read": true,
+      "readAt": "2026-04-07T18:10:20.835Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "title": "New Workshop Request",
+      "message": "You have a new workshop request for DevOps training.",
+      "isRead": true,
+      "createdAt": "2024-02-28T15:30:00Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "Payment Required",
+      "message": "Please complete the payment for your AI workshop booking.",
+      "isRead": false,
+      "createdAt": "2024-03-02T09:15:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 5,
+      "title": "Workshop Completed",
+      "message": "Thank you for attending the React workshop. Please leave a review.",
+      "isRead": true,
+      "createdAt": "2024-03-26T16:45:00Z"
+    },
+    {
+      "id": 5,
+      "userId": 7,
+      "title": "Review Received",
+      "message": "Your review for the Python workshop has been submitted successfully.",
+      "isRead": false,
+      "createdAt": "2024-04-11T10:35:00Z"
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "title": "Booking Cancelled",
+      "message": "Your cybersecurity workshop booking has been cancelled due to scheduling conflicts.",
+      "isRead": true,
+      "createdAt": "2024-03-15T13:20:00Z"
+    }
+  ],
+  "dashboard": {
+    "overview": {
+      "stats": {
+        "workshopsCompleted": 12,
+        "learningHours": 48,
+        "certificatesEarned": 8,
+        "currentStreak": 5
+      },
+      "upcomingSessions": [
+        {
+          "id": 1,
+          "title": "Advanced React Patterns",
+          "instructor": "Sarah Johnson",
+          "date": "2024-03-20T14:00:00Z",
+          "duration": 90,
+          "type": "live"
+        },
+        {
+          "id": 2,
+          "title": "Node.js Microservices",
+          "instructor": "Mike Chen",
+          "date": "2024-03-22T16:00:00Z",
+          "duration": 120,
+          "type": "recorded"
+        }
+      ],
+      "recentActivity": [
+        {
+          "id": 1,
+          "type": "workshop_completed",
+          "title": "JavaScript Fundamentals",
+          "timestamp": "2024-03-15T10:30:00Z",
+          "icon": "trophy"
+        },
+        {
+          "id": 2,
+          "type": "certificate_earned",
+          "title": "React Basics Certificate",
+          "timestamp": "2024-03-14T15:45:00Z",
+          "icon": "award"
+        }
+      ]
+    },
+    "recommendations": {
+      "recommendations": [
+        {
+          "id": 1,
+          "title": "Vue.js 3 Complete Guide",
+          "instructor": "Alex Rivera",
+          "category": "Frontend",
+          "level": "Intermediate",
+          "duration": 240,
+          "rating": 4.8,
+          "price": 49.99,
+          "image": "https://via.placeholder.com/300x200/4F46E5/FFFFFF?text=Vue.js",
+          "matchScore": 95
+        },
+        {
+          "id": 2,
+          "title": "Python for Data Science",
+          "instructor": "Dr. Lisa Wang",
+          "category": "Data Science",
+          "level": "Beginner",
+          "duration": 360,
+          "rating": 4.9,
+          "price": 79.99,
+          "image": "https://via.placeholder.com/300x200/059669/FFFFFF?text=Python",
+          "matchScore": 88
+        },
+        {
+          "id": 3,
+          "title": "AWS Cloud Architecture",
+          "instructor": "John Smith",
+          "category": "Cloud",
+          "level": "Advanced",
+          "duration": 300,
+          "rating": 4.7,
+          "price": 99.99,
+          "image": "https://via.placeholder.com/300x200/FF9900/FFFFFF?text=AWS",
+          "matchScore": 82
+        }
+      ]
+    },
+    "progress": {
+      "skills": [
+        {
+          "name": "JavaScript",
+          "level": "Advanced",
+          "progress": 85,
+          "coursesCompleted": 6
+        },
+        {
+          "name": "React",
+          "level": "Intermediate",
+          "progress": 70,
+          "coursesCompleted": 4
+        },
+        {
+          "name": "Node.js",
+          "level": "Intermediate",
+          "progress": 60,
+          "coursesCompleted": 3
+        }
+      ],
+      "goals": [
+        {
+          "id": 1,
+          "title": "Complete Full-Stack Track",
+          "target": "2024-06-30",
+          "progress": 65
+        },
+        {
+          "id": 2,
+          "title": "Earn 10 Certificates",
+          "target": "2024-05-31",
+          "progress": 80
+        }
+      ]
+    },
+    "bookings": [
+      {
+        "id": 1,
+        "workshopId": 101,
+        "title": "React Advanced Patterns",
+        "instructor": "Sarah Johnson",
+        "date": "2024-03-20T14:00:00Z",
+        "status": "confirmed",
+        "price": 89.99,
+        "paymentStatus": "paid"
+      },
+      {
+        "id": 2,
+        "workshopId": 102,
+        "title": "Node.js Microservices",
+        "instructor": "Mike Chen",
+        "date": "2024-03-22T16:00:00Z",
+        "status": "upcoming",
+        "price": 79.99,
+        "paymentStatus": "paid"
+      },
+      {
+        "id": 3,
+        "workshopId": 103,
+        "title": "CSS Masterclass",
+        "instructor": "Emily Davis",
+        "date": "2024-03-18T10:00:00Z",
+        "status": "completed",
+        "price": 49.99,
+        "paymentStatus": "paid"
+      }
+    ]
+  },
+  "mockSessions": [
+    {
+      "id": 1,
+      "userId": 999,
+      "accessToken": "mock_access_999_1774593849303_ixfu428k",
+      "refreshToken": "mock_refresh_999_1774593849303_fa9qipyt",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T06:44:09.303Z",
+      "expiresAt": "2026-03-27T07:44:09.303Z"
+    },
+    {
+      "id": 2,
+      "userId": 101,
+      "accessToken": "mock_access_101_1774593869440_c4gjoy53",
+      "refreshToken": "mock_refresh_101_1774593869440_r01anl0s",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T06:44:29.440Z",
+      "expiresAt": "2026-03-27T07:44:29.441Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774595030104_hfer3823",
+      "refreshToken": "mock_refresh_1_1774595030104_tkx4y1r4",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:03:50.104Z",
+      "expiresAt": "2026-03-27T08:03:50.104Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774595056258_gvw2c1zz",
+      "refreshToken": "mock_refresh_3_1774595056258_5zesz1fz",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:04:16.258Z",
+      "expiresAt": "2026-03-27T08:04:16.258Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774595300842_j7q8oun6",
+      "refreshToken": "mock_refresh_1_1774595300842_e1ox4we0",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:08:20.842Z",
+      "expiresAt": "2026-03-27T08:08:20.842Z"
+    },
+    {
+      "id": 6,
+      "userId": 101,
+      "accessToken": "mock_access_101_1774595313757_baa57wsg",
+      "refreshToken": "mock_refresh_101_1774595313757_r3147xux",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:08:33.757Z",
+      "expiresAt": "2026-03-27T08:08:33.757Z"
+    },
+    {
+      "id": 7,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774596109288_5r9v4ecp",
+      "refreshToken": "mock_refresh_3_1774596109288_lg37h0pu",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:21:49.288Z",
+      "expiresAt": "2026-03-27T08:21:49.288Z"
+    },
+    {
+      "id": 8,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774596615183_jh7ofgjk",
+      "refreshToken": "mock_refresh_3_1774596615183_wb37wx2t",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:30:15.186Z",
+      "expiresAt": "2026-03-27T08:30:15.186Z"
+    },
+    {
+      "id": 9,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774596711806_rd7wnqah",
+      "refreshToken": "mock_refresh_3_1774596711806_d5znxw0h",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T07:31:51.806Z",
+      "expiresAt": "2026-03-27T08:31:51.806Z"
+    },
+    {
+      "id": 10,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774618038639_auyhfs3b",
+      "refreshToken": "mock_refresh_3_1774618038642_r667l3vg",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-27T13:27:18.643Z",
+      "expiresAt": "2026-03-27T14:27:18.643Z"
+    },
+    {
+      "id": 11,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774767657501_8rgvzi83",
+      "refreshToken": "mock_refresh_3_1774767657501_ysrparwo",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:00:57.502Z",
+      "expiresAt": "2026-03-29T08:00:57.502Z"
+    },
+    {
+      "id": 12,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774767773723_55kzggsn",
+      "refreshToken": "mock_refresh_3_1774767773723_k9deealc",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:02:53.723Z",
+      "expiresAt": "2026-03-29T08:02:53.723Z"
+    },
+    {
+      "id": 13,
+      "userId": 101,
+      "accessToken": "mock_access_101_1774767779255_4a6ubfe5",
+      "refreshToken": "mock_refresh_101_1774767779255_7k3momte",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:02:59.255Z",
+      "expiresAt": "2026-03-29T08:02:59.257Z"
+    },
+    {
+      "id": 14,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774768117936_ene9d2cn",
+      "refreshToken": "mock_refresh_3_1774768117936_sf28r9ux",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:08:37.937Z",
+      "expiresAt": "2026-03-29T08:08:37.937Z"
+    },
+    {
+      "id": 15,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774768751131_ez4xttwm",
+      "refreshToken": "mock_refresh_3_1774768751132_smjwo83t",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:19:11.132Z",
+      "expiresAt": "2026-03-29T08:19:11.132Z"
+    },
+    {
+      "id": 16,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774769318186_xclc77ue",
+      "refreshToken": "mock_refresh_1_1774769318186_jo9f0ru7",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:28:38.186Z",
+      "expiresAt": "2026-03-29T08:28:38.187Z"
+    },
+    {
+      "id": 17,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774769455356_hoyxwdbe",
+      "refreshToken": "mock_refresh_3_1774769455357_samytkdy",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-29T07:30:55.357Z",
+      "expiresAt": "2026-03-29T08:30:55.357Z"
+    },
+    {
+      "id": 18,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774850190957_z6zvksmq",
+      "refreshToken": "mock_refresh_3_1774850190957_3y8zmxpo",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T05:56:30.957Z",
+      "expiresAt": "2026-03-30T06:11:30.957Z"
+    },
+    {
+      "id": 19,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774850192127_5sku8x32",
+      "refreshToken": "mock_refresh_3_1774850192127_3ls0xooh",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T05:56:32.127Z",
+      "expiresAt": "2026-03-30T06:11:32.127Z"
+    },
+    {
+      "id": 20,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850254652_y1jfk3ik",
+      "refreshToken": "mock_refresh_1_1774850254652_8owg5729",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T05:57:34.652Z",
+      "expiresAt": "2026-03-30T06:12:34.652Z"
+    },
+    {
+      "id": 21,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850256284_nu5oh1po",
+      "refreshToken": "mock_refresh_1_1774850256284_84zx0oaj",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T05:57:36.284Z",
+      "expiresAt": "2026-03-30T06:12:36.284Z"
+    },
+    {
+      "id": 22,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850678993_npgm68ud",
+      "refreshToken": "mock_refresh_1_1774850678994_tn2f0jqi",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:04:38.994Z",
+      "expiresAt": "2026-03-30T06:19:38.994Z"
+    },
+    {
+      "id": 23,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850700409_3h3mc91v",
+      "refreshToken": "mock_refresh_1_1774850700409_tp55ezss",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:05:00.409Z",
+      "expiresAt": "2026-03-30T06:20:00.409Z"
+    },
+    {
+      "id": 24,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850745711_agilgsg8",
+      "refreshToken": "mock_refresh_1_1774850745711_1j9v3zmy",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:05:45.711Z",
+      "expiresAt": "2026-03-30T06:20:45.711Z"
+    },
+    {
+      "id": 25,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850747734_v77tymqg",
+      "refreshToken": "mock_refresh_1_1774850747734_wqg6f837",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:05:47.734Z",
+      "expiresAt": "2026-03-30T06:20:47.734Z"
+    },
+    {
+      "id": 26,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850760682_lk4b0dvp",
+      "refreshToken": "mock_refresh_1_1774850760682_9nw15tv7",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:06:00.682Z",
+      "expiresAt": "2026-03-30T06:21:00.682Z"
+    },
+    {
+      "id": 27,
+      "userId": 999,
+      "accessToken": "mock_access_999_1774850798637_9oayn9m4",
+      "refreshToken": "mock_refresh_999_1774850798637_3z70qfm7",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:06:38.637Z",
+      "expiresAt": "2026-03-30T06:21:38.637Z"
+    },
+    {
+      "id": 28,
+      "userId": 999,
+      "accessToken": "mock_access_999_1774850811723_x801yxvd",
+      "refreshToken": "mock_refresh_999_1774850811723_cqzunse4",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:06:51.723Z",
+      "expiresAt": "2026-03-30T06:21:51.723Z"
+    },
+    {
+      "id": 29,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774850939243_lv86fnva",
+      "refreshToken": "mock_refresh_1_1774850939243_4esvot68",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:08:59.243Z",
+      "expiresAt": "2026-03-30T06:23:59.243Z"
+    },
+    {
+      "id": 30,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774851467540_zttf3a57",
+      "refreshToken": "mock_refresh_1_1774851467540_e55bvn4g",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T06:17:47.540Z",
+      "expiresAt": "2026-03-30T06:32:47.540Z"
+    },
+    {
+      "id": 31,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774856966646_50ltqtlz",
+      "refreshToken": "mock_refresh_3_1774856966646_fcc9fujh",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T07:49:26.646Z",
+      "expiresAt": "2026-03-30T08:04:26.646Z"
+    },
+    {
+      "id": 32,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774856987002_sdm183uo",
+      "refreshToken": "mock_refresh_3_1774856987002_gkeg51m4",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T07:49:47.002Z",
+      "expiresAt": "2026-03-30T08:04:47.002Z"
+    },
+    {
+      "id": 33,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774857041267_6f7i2snx",
+      "refreshToken": "mock_refresh_3_1774857041267_ed2a1yzz",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T07:50:41.267Z",
+      "expiresAt": "2026-03-30T08:05:41.267Z"
+    },
+    {
+      "id": 34,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774857291344_3kpw7try",
+      "refreshToken": "mock_refresh_3_1774857291344_n97sjxem",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T07:54:51.344Z",
+      "expiresAt": "2026-03-30T08:09:51.344Z"
+    },
+    {
+      "id": 35,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774857559897_w66m0p0x",
+      "refreshToken": "mock_refresh_3_1774857559897_akmc66y7",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T07:59:19.897Z",
+      "expiresAt": "2026-03-30T08:14:19.897Z"
+    },
+    {
+      "id": 36,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774859627104_isg70ot8",
+      "refreshToken": "mock_refresh_3_1774859627104_aox5cnww",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T08:33:47.105Z",
+      "expiresAt": "2026-03-30T08:48:47.105Z"
+    },
+    {
+      "id": 37,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774860790141_m4zounc3",
+      "refreshToken": "mock_refresh_3_1774860790141_8hxyzp9x",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T08:53:10.141Z",
+      "expiresAt": "2026-03-30T09:08:10.141Z"
+    },
+    {
+      "id": 38,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774860890152_vwyj486e",
+      "refreshToken": "mock_refresh_3_1774860890152_425a9ryr",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T08:54:50.152Z",
+      "expiresAt": "2026-03-30T09:09:50.152Z"
+    },
+    {
+      "id": 39,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774861240324_j6jc9qc7",
+      "refreshToken": "mock_refresh_3_1774861240324_1vwe65yo",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T09:00:40.324Z",
+      "expiresAt": "2026-03-30T09:15:40.324Z"
+    },
+    {
+      "id": 40,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774861263194_ykq9y0xz",
+      "refreshToken": "mock_refresh_3_1774861263194_mgll17d0",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T09:01:03.194Z",
+      "expiresAt": "2026-03-30T09:16:03.194Z"
+    },
+    {
+      "id": 41,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774864358653_wf7qb1j8",
+      "refreshToken": "mock_refresh_3_1774864358653_1jriotyk",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T09:52:38.653Z",
+      "expiresAt": "2026-03-30T10:07:38.653Z"
+    },
+    {
+      "id": 42,
+      "userId": 1000,
+      "accessToken": "mock_access_1000_1774864402221_2xe4g6wb",
+      "refreshToken": "mock_refresh_1000_1774864402221_v450w3tc",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-30T09:53:22.221Z",
+      "expiresAt": "2026-03-30T10:08:22.221Z"
+    },
+    {
+      "id": 43,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774934005170_nznwv0lo",
+      "refreshToken": "mock_refresh_3_1774934005170_0d8834ot",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T05:13:25.170Z",
+      "expiresAt": "2026-03-31T05:28:25.170Z"
+    },
+    {
+      "id": 44,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774934027460_tec5p353",
+      "refreshToken": "mock_refresh_3_1774934027460_enqtrlpy",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T05:13:47.460Z",
+      "expiresAt": "2026-03-31T05:28:47.460Z"
+    },
+    {
+      "id": 45,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774934897617_sworakx5",
+      "refreshToken": "mock_refresh_3_1774934897617_1zn4gei4",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T05:28:17.617Z",
+      "expiresAt": "2026-03-31T05:43:17.617Z"
+    },
+    {
+      "id": 46,
+      "userId": 1,
+      "accessToken": "mock_access_1_1774935181504_0irvlcl9",
+      "refreshToken": "mock_refresh_1_1774935181504_89e1jofu",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T05:33:01.504Z",
+      "expiresAt": "2026-03-31T05:48:01.504Z"
+    },
+    {
+      "id": 47,
+      "userId": 101,
+      "accessToken": "mock_access_101_1774936614052_nvjzy6xw",
+      "refreshToken": "mock_refresh_101_1774936614052_m7bist34",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T05:56:54.052Z",
+      "expiresAt": "2026-03-31T06:11:54.052Z"
+    },
+    {
+      "id": 48,
+      "userId": 3,
+      "accessToken": "mock_access_3_1774936659497_666v7gqh",
+      "refreshToken": "mock_refresh_3_1774936659497_bglnaib3",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T05:57:39.497Z",
+      "expiresAt": "2026-03-31T06:12:39.497Z"
+    },
+    {
+      "id": 49,
+      "userId": 101,
+      "accessToken": "mock_access_101_1774937237963_a09culn1",
+      "refreshToken": "mock_refresh_101_1774937237963_81rmzylf",
+      "provider": "LOCAL",
+      "createdAt": "2026-03-31T06:07:17.963Z",
+      "expiresAt": "2026-03-31T06:22:17.964Z"
+    },
+    {
+      "id": 50,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775023086894_lfeyathm",
+      "refreshToken": "mock_refresh_3_1775023086894_771qbxao",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T05:58:06.895Z",
+      "expiresAt": "2026-04-01T06:13:06.895Z"
+    },
+    {
+      "id": 51,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775028202390_x66rffoy",
+      "refreshToken": "mock_refresh_101_1775028202390_en30si2j",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T07:23:22.390Z",
+      "expiresAt": "2026-04-01T07:38:22.390Z"
+    },
+    {
+      "id": 52,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775034126718_j4509x8o",
+      "refreshToken": "mock_refresh_1_1775034126719_8snx1h46",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T09:02:06.719Z",
+      "expiresAt": "2026-04-01T09:17:06.719Z"
+    },
+    {
+      "id": 53,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775034262935_r3lajm8h",
+      "refreshToken": "mock_refresh_1_1775034262935_tx57iyfn",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T09:04:22.935Z",
+      "expiresAt": "2026-04-01T09:19:22.935Z"
+    },
+    {
+      "id": 54,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775037032897_z4u7fq62",
+      "refreshToken": "mock_refresh_1_1775037032899_tjbiomtt",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T09:50:32.899Z",
+      "expiresAt": "2026-04-01T10:05:32.899Z"
+    },
+    {
+      "id": 55,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775037212085_l8xyabe4",
+      "refreshToken": "mock_refresh_3_1775037212085_6knytpg6",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T09:53:32.085Z",
+      "expiresAt": "2026-04-01T10:08:32.085Z"
+    },
+    {
+      "id": 56,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775037858215_zakvp1do",
+      "refreshToken": "mock_refresh_101_1775037858215_ri4zxkq3",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T10:04:18.215Z",
+      "expiresAt": "2026-04-01T10:19:18.215Z"
+    },
+    {
+      "id": 57,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775038137463_r7f61i5v",
+      "refreshToken": "mock_refresh_3_1775038137463_74kpa3wc",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T10:08:57.463Z",
+      "expiresAt": "2026-04-01T10:23:57.463Z"
+    },
+    {
+      "id": 58,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775038301015_5txf11in",
+      "refreshToken": "mock_refresh_101_1775038301015_wydp5kkx",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T10:11:41.015Z",
+      "expiresAt": "2026-04-01T10:26:41.015Z"
+    },
+    {
+      "id": 59,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775038577178_0fofgukb",
+      "refreshToken": "mock_refresh_1_1775038577179_glwjp4g7",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-01T10:16:17.179Z",
+      "expiresAt": "2026-04-01T10:31:17.179Z"
+    },
+    {
+      "id": 60,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775135721055_n1xt5w59",
+      "refreshToken": "mock_refresh_1_1775135721055_ft4a34k5",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T13:15:21.055Z",
+      "expiresAt": "2026-04-02T13:30:21.055Z"
+    },
+    {
+      "id": 61,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775136794604_os81v704",
+      "refreshToken": "mock_refresh_3_1775136794604_jxuicwvj",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T13:33:14.605Z",
+      "expiresAt": "2026-04-02T13:48:14.605Z"
+    },
+    {
+      "id": 62,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775143533546_lfesblqx",
+      "refreshToken": "mock_refresh_1_1775143533548_929ve38d",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:25:33.549Z",
+      "expiresAt": "2026-04-02T15:40:33.549Z"
+    },
+    {
+      "id": 63,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775143654084_4v5bewo5",
+      "refreshToken": "mock_refresh_1_1775143654084_bdjyhvbp",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:27:34.084Z",
+      "expiresAt": "2026-04-02T15:42:34.084Z"
+    },
+    {
+      "id": 64,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775143693336_mljmjoma",
+      "refreshToken": "mock_refresh_101_1775143693336_iqkdxa2w",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:28:13.336Z",
+      "expiresAt": "2026-04-02T15:43:13.336Z"
+    },
+    {
+      "id": 65,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775143899071_j0drpi2b",
+      "refreshToken": "mock_refresh_1_1775143899072_yptxpeip",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:31:39.072Z",
+      "expiresAt": "2026-04-02T15:46:39.072Z"
+    },
+    {
+      "id": 66,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775144284202_zft6lkv7",
+      "refreshToken": "mock_refresh_3_1775144284208_b70hjtlj",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:38:04.213Z",
+      "expiresAt": "2026-04-02T15:53:04.213Z"
+    },
+    {
+      "id": 67,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775145486162_o94owjyu",
+      "refreshToken": "mock_refresh_101_1775145486162_x4antibj",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:58:06.163Z",
+      "expiresAt": "2026-04-02T16:13:06.163Z"
+    },
+    {
+      "id": 68,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775145558491_kcscay5w",
+      "refreshToken": "mock_refresh_1_1775145558491_c6cz76r8",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T15:59:18.491Z",
+      "expiresAt": "2026-04-02T16:14:18.491Z"
+    },
+    {
+      "id": 69,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775145969721_o54gb3m5",
+      "refreshToken": "mock_refresh_1_1775145969721_2hx9tvms",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:06:09.721Z",
+      "expiresAt": "2026-04-02T16:21:09.721Z"
+    },
+    {
+      "id": 70,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775146225881_0ftta4gw",
+      "refreshToken": "mock_refresh_1_1775146225881_pvrkbl67",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:10:25.881Z",
+      "expiresAt": "2026-04-02T16:25:25.881Z"
+    },
+    {
+      "id": 71,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775146429894_ls40zgk9",
+      "refreshToken": "mock_refresh_101_1775146429894_1g6nif8m",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:13:49.894Z",
+      "expiresAt": "2026-04-02T16:28:49.894Z"
+    },
+    {
+      "id": 72,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775146591460_man6ux1f",
+      "refreshToken": "mock_refresh_101_1775146591460_a8xdn5qq",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:16:31.460Z",
+      "expiresAt": "2026-04-02T16:31:31.460Z"
+    },
+    {
+      "id": 73,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775146874698_e54njqpb",
+      "refreshToken": "mock_refresh_101_1775146874698_lkvjx9ic",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:21:14.698Z",
+      "expiresAt": "2026-04-02T16:36:14.698Z"
+    },
+    {
+      "id": 74,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775147186674_w78rpvpc",
+      "refreshToken": "mock_refresh_101_1775147186674_wqwd5ac6",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:26:26.674Z",
+      "expiresAt": "2026-04-02T16:41:26.674Z"
+    },
+    {
+      "id": 75,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775147256623_xhdq47bo",
+      "refreshToken": "mock_refresh_101_1775147256623_nrhgmfad",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:27:36.623Z",
+      "expiresAt": "2026-04-02T16:42:36.623Z"
+    },
+    {
+      "id": 76,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775148141278_h861fvsp",
+      "refreshToken": "mock_refresh_101_1775148141278_pfgzctu0",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:42:21.278Z",
+      "expiresAt": "2026-04-02T16:57:21.278Z"
+    },
+    {
+      "id": 77,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775148185111_zcgftsek",
+      "refreshToken": "mock_refresh_101_1775148185111_0lm1908x",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:43:05.111Z",
+      "expiresAt": "2026-04-02T16:58:05.111Z"
+    },
+    {
+      "id": 78,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775148320527_nuhoy5v7",
+      "refreshToken": "mock_refresh_101_1775148320527_juyh3l2m",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T16:45:20.527Z",
+      "expiresAt": "2026-04-02T17:00:20.527Z"
+    },
+    {
+      "id": 79,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775154845049_ftqmo4x6",
+      "refreshToken": "mock_refresh_101_1775154845049_ifqfwcgj",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:34:05.049Z",
+      "expiresAt": "2026-04-02T18:49:05.049Z"
+    },
+    {
+      "id": 80,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775155101107_hh5m615d",
+      "refreshToken": "mock_refresh_3_1775155101107_28cju36k",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:38:21.107Z",
+      "expiresAt": "2026-04-02T18:53:21.107Z"
+    },
+    {
+      "id": 81,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775155242765_pddw2tfj",
+      "refreshToken": "mock_refresh_3_1775155242765_n1fpfgt0",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:40:42.765Z",
+      "expiresAt": "2026-04-02T18:55:42.765Z"
+    },
+    {
+      "id": 82,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775155253280_apjnfnlg",
+      "refreshToken": "mock_refresh_101_1775155253280_fo777h1r",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:40:53.280Z",
+      "expiresAt": "2026-04-02T18:55:53.280Z"
+    },
+    {
+      "id": 83,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775155266220_vm0ymzuh",
+      "refreshToken": "mock_refresh_3_1775155266220_ewv0xblx",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:41:06.220Z",
+      "expiresAt": "2026-04-02T18:56:06.220Z"
+    },
+    {
+      "id": 84,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775155270861_r3rsrsom",
+      "refreshToken": "mock_refresh_1_1775155270861_m15blx9y",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:41:10.861Z",
+      "expiresAt": "2026-04-02T18:56:10.862Z"
+    },
+    {
+      "id": 85,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775155307760_9h4to448",
+      "refreshToken": "mock_refresh_101_1775155307760_eyd1oj8f",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:41:47.760Z",
+      "expiresAt": "2026-04-02T18:56:47.760Z"
+    },
+    {
+      "id": 86,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775155748418_twb52j3z",
+      "refreshToken": "mock_refresh_101_1775155748418_1hjpt9s2",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:49:08.419Z",
+      "expiresAt": "2026-04-02T19:04:08.419Z"
+    },
+    {
+      "id": 87,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775155844114_ck3iqztz",
+      "refreshToken": "mock_refresh_101_1775155844114_czneznd2",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:50:44.114Z",
+      "expiresAt": "2026-04-02T19:05:44.114Z"
+    },
+    {
+      "id": 88,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775155898147_wjyhnsx9",
+      "refreshToken": "mock_refresh_1_1775155898147_j5k4zl54",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:51:38.147Z",
+      "expiresAt": "2026-04-02T19:06:38.147Z"
+    },
+    {
+      "id": 89,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775155931489_rzfepvh7",
+      "refreshToken": "mock_refresh_3_1775155931489_nfssdy83",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:52:11.489Z",
+      "expiresAt": "2026-04-02T19:07:11.489Z"
+    },
+    {
+      "id": 90,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775155954842_ys6mvdam",
+      "refreshToken": "mock_refresh_1_1775155954842_59lo1cl2",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:52:34.842Z",
+      "expiresAt": "2026-04-02T19:07:34.842Z"
+    },
+    {
+      "id": 91,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775156082881_7ym9cal8",
+      "refreshToken": "mock_refresh_1_1775156082881_9ixkqxkc",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-02T18:54:42.881Z",
+      "expiresAt": "2026-04-02T19:09:42.881Z"
+    },
+    {
+      "id": 92,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775562196646_drnrwbg6",
+      "refreshToken": "mock_refresh_101_1775562196646_kppbwria",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T11:43:16.647Z",
+      "expiresAt": "2026-04-07T11:58:16.647Z"
+    },
+    {
+      "id": 93,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775573654186_f66wi4u9",
+      "refreshToken": "mock_refresh_999_1775573654186_7kuf6opw",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T14:54:14.186Z",
+      "expiresAt": "2026-04-07T15:09:14.186Z"
+    },
+    {
+      "id": 94,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775573972784_s2v04hgo",
+      "refreshToken": "mock_refresh_999_1775573972784_zkki98g5",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T14:59:32.784Z",
+      "expiresAt": "2026-04-07T15:14:32.784Z"
+    },
+    {
+      "id": 95,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775574117461_pd7zle7p",
+      "refreshToken": "mock_refresh_999_1775574117461_aihf8qet",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T15:01:57.461Z",
+      "expiresAt": "2026-04-07T15:16:57.461Z"
+    },
+    {
+      "id": 96,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775574553215_xvuowjze",
+      "refreshToken": "mock_refresh_999_1775574553215_fv54m3am",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T15:09:13.215Z",
+      "expiresAt": "2026-04-07T15:24:13.215Z"
+    },
+    {
+      "id": 97,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775576423651_g2k1n7dv",
+      "refreshToken": "mock_refresh_999_1775576423652_ly6hslk9",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T15:40:23.652Z",
+      "expiresAt": "2026-04-07T15:55:23.652Z"
+    },
+    {
+      "id": 98,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775583176052_cdj9boo4",
+      "refreshToken": "mock_refresh_1_1775583176052_w977x205",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:32:56.052Z",
+      "expiresAt": "2026-04-07T17:47:56.052Z"
+    },
+    {
+      "id": 99,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775583207240_9wq3mq6k",
+      "refreshToken": "mock_refresh_3_1775583207240_1dnlil78",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:33:27.240Z",
+      "expiresAt": "2026-04-07T17:48:27.240Z"
+    },
+    {
+      "id": 100,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775583241635_n3w8zn4b",
+      "refreshToken": "mock_refresh_101_1775583241635_pm9mbq9p",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:34:01.635Z",
+      "expiresAt": "2026-04-07T17:49:01.635Z"
+    },
+    {
+      "id": 101,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775583306829_ox6i5tzx",
+      "refreshToken": "mock_refresh_101_1775583306829_rz1f640i",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:35:06.829Z",
+      "expiresAt": "2026-04-07T17:50:06.829Z"
+    },
+    {
+      "id": 102,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775584295819_vcafl2kc",
+      "refreshToken": "mock_refresh_101_1775584295820_lp6v6v1f",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:51:35.820Z",
+      "expiresAt": "2026-04-07T18:06:35.820Z"
+    },
+    {
+      "id": 103,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775584467491_dg9qhr35",
+      "refreshToken": "mock_refresh_3_1775584467491_njeu5vqz",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:54:27.491Z",
+      "expiresAt": "2026-04-07T18:09:27.491Z"
+    },
+    {
+      "id": 104,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775584658047_dy93h8mp",
+      "refreshToken": "mock_refresh_3_1775584658047_lu0zfkv6",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:57:38.047Z",
+      "expiresAt": "2026-04-07T18:12:38.047Z"
+    },
+    {
+      "id": 105,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775584719751_rnkw45te",
+      "refreshToken": "mock_refresh_3_1775584719751_hw975h4f",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:58:39.751Z",
+      "expiresAt": "2026-04-07T18:13:39.751Z"
+    },
+    {
+      "id": 106,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775584727965_6qs8stv0",
+      "refreshToken": "mock_refresh_3_1775584727965_jeigellm",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T17:58:47.965Z",
+      "expiresAt": "2026-04-07T18:13:47.965Z"
+    },
+    {
+      "id": 107,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775584901587_otws9sxh",
+      "refreshToken": "mock_refresh_3_1775584901587_ts1wmt4d",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:01:41.587Z",
+      "expiresAt": "2026-04-07T18:16:41.587Z"
+    },
+    {
+      "id": 108,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775585047745_3gplsgwh",
+      "refreshToken": "mock_refresh_3_1775585047745_1h9k7lv0",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:04:07.745Z",
+      "expiresAt": "2026-04-07T18:19:07.745Z"
+    },
+    {
+      "id": 109,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775585226613_7jiib6s6",
+      "refreshToken": "mock_refresh_101_1775585226614_majwn2e3",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:07:06.614Z",
+      "expiresAt": "2026-04-07T18:22:06.614Z"
+    },
+    {
+      "id": 110,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775585244980_t3rj86e9",
+      "refreshToken": "mock_refresh_1_1775585244980_14hu9fgv",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:07:24.981Z",
+      "expiresAt": "2026-04-07T18:22:24.981Z"
+    },
+    {
+      "id": 111,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775585267255_crv6wybc",
+      "refreshToken": "mock_refresh_1_1775585267255_9n1qpktr",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:07:47.255Z",
+      "expiresAt": "2026-04-07T18:22:47.255Z"
+    },
+    {
+      "id": 112,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775585357595_bpygui5j",
+      "refreshToken": "mock_refresh_1_1775585357595_iifpnxxx",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:09:17.595Z",
+      "expiresAt": "2026-04-07T18:24:17.595Z"
+    },
+    {
+      "id": 113,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775585589179_escnhxzo",
+      "refreshToken": "mock_refresh_1_1775585589179_bs3mnxsb",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:13:09.179Z",
+      "expiresAt": "2026-04-07T18:28:09.179Z"
+    },
+    {
+      "id": 114,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775585832703_bhb082zj",
+      "refreshToken": "mock_refresh_1_1775585832703_qhn9biyd",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:17:12.703Z",
+      "expiresAt": "2026-04-07T18:32:12.703Z"
+    },
+    {
+      "id": 115,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775585867634_e71xxg60",
+      "refreshToken": "mock_refresh_1_1775585867634_xiobh3ct",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:17:47.634Z",
+      "expiresAt": "2026-04-07T18:32:47.634Z"
+    },
+    {
+      "id": 116,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775585933312_926wrg4x",
+      "refreshToken": "mock_refresh_101_1775585933312_44ff3o8q",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:18:53.312Z",
+      "expiresAt": "2026-04-07T18:33:53.312Z"
+    },
+    {
+      "id": 117,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775586089131_93inrknz",
+      "refreshToken": "mock_refresh_101_1775586089131_habe366e",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:21:29.131Z",
+      "expiresAt": "2026-04-07T18:36:29.131Z"
+    },
+    {
+      "id": 118,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775586286657_7phgm8ee",
+      "refreshToken": "mock_refresh_101_1775586286657_4x179eod",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:24:46.657Z",
+      "expiresAt": "2026-04-07T18:39:46.657Z"
+    },
+    {
+      "id": 119,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775586463293_68qd53ma",
+      "refreshToken": "mock_refresh_101_1775586463293_0ntxud02",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:27:43.293Z",
+      "expiresAt": "2026-04-07T18:42:43.293Z"
+    },
+    {
+      "id": 120,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775586640709_sjmhhg94",
+      "refreshToken": "mock_refresh_101_1775586640709_elf65lyb",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:30:40.709Z",
+      "expiresAt": "2026-04-07T18:45:40.709Z"
+    },
+    {
+      "id": 121,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775586892615_c4eyx13d",
+      "refreshToken": "mock_refresh_1_1775586892615_zvyluw3g",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:34:52.615Z",
+      "expiresAt": "2026-04-07T18:49:52.615Z"
+    },
+    {
+      "id": 122,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775587005798_h92azq0w",
+      "refreshToken": "mock_refresh_101_1775587005798_oz9dprcm",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:36:45.798Z",
+      "expiresAt": "2026-04-07T18:51:45.798Z"
+    },
+    {
+      "id": 123,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775587013635_6c8geapy",
+      "refreshToken": "mock_refresh_3_1775587013635_w2y3poon",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:36:53.635Z",
+      "expiresAt": "2026-04-07T18:51:53.635Z"
+    },
+    {
+      "id": 124,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775587091109_lpiatg9l",
+      "refreshToken": "mock_refresh_3_1775587091109_w3bvhypi",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:38:11.109Z",
+      "expiresAt": "2026-04-07T18:53:11.109Z"
+    },
+    {
+      "id": 125,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775587420949_tp1ozpdp",
+      "refreshToken": "mock_refresh_3_1775587420950_yamtnivv",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:43:40.950Z",
+      "expiresAt": "2026-04-07T18:58:40.950Z"
+    },
+    {
+      "id": 126,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775587432035_h5ttd8v4",
+      "refreshToken": "mock_refresh_3_1775587432035_shuuryze",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:43:52.035Z",
+      "expiresAt": "2026-04-07T18:58:52.035Z"
+    },
+    {
+      "id": 127,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775587479712_io3hgp9r",
+      "refreshToken": "mock_refresh_3_1775587479712_kndwsuph",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:44:39.712Z",
+      "expiresAt": "2026-04-07T18:59:39.712Z"
+    },
+    {
+      "id": 128,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775587775814_fw8rcey7",
+      "refreshToken": "mock_refresh_3_1775587775814_c8cymma5",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T18:49:35.814Z",
+      "expiresAt": "2026-04-07T19:04:35.814Z"
+    },
+    {
+      "id": 129,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775588677431_6bpjdshu",
+      "refreshToken": "mock_refresh_3_1775588677431_cj2kdq1a",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:04:37.431Z",
+      "expiresAt": "2026-04-07T19:19:37.431Z"
+    },
+    {
+      "id": 130,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775589760689_k852jzcn",
+      "refreshToken": "mock_refresh_3_1775589760689_evy2k2cj",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:22:40.696Z",
+      "expiresAt": "2026-04-07T19:37:40.696Z"
+    },
+    {
+      "id": 131,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775590382084_l903iiu3",
+      "refreshToken": "mock_refresh_3_1775590382084_id54phhx",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:33:02.084Z",
+      "expiresAt": "2026-04-07T19:48:02.084Z"
+    },
+    {
+      "id": 132,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775590454090_d3vttmvx",
+      "refreshToken": "mock_refresh_3_1775590454090_3mtcrs2i",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:34:14.090Z",
+      "expiresAt": "2026-04-07T19:49:14.090Z"
+    },
+    {
+      "id": 133,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775590708430_9arpciah",
+      "refreshToken": "mock_refresh_3_1775590708430_1m6xxav4",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:38:28.431Z",
+      "expiresAt": "2026-04-07T19:53:28.431Z"
+    },
+    {
+      "id": 134,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775590874258_qg35vvn8",
+      "refreshToken": "mock_refresh_101_1775590874259_hujusk2d",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:41:14.259Z",
+      "expiresAt": "2026-04-07T19:56:14.259Z"
+    },
+    {
+      "id": 135,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775590904829_pqb73t3k",
+      "refreshToken": "mock_refresh_999_1775590904829_4b0tyw8a",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-07T19:41:44.829Z",
+      "expiresAt": "2026-04-07T19:56:44.829Z"
+    },
+    {
+      "id": 136,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775627451327_re06uvpr",
+      "refreshToken": "mock_refresh_101_1775627451327_wkb7czot",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-08T05:50:51.327Z",
+      "expiresAt": "2026-04-08T06:05:51.327Z"
+    },
+    {
+      "id": 137,
+      "userId": 101,
+      "accessToken": "mock_access_101_1775627461336_50rm8k9n",
+      "refreshToken": "mock_refresh_101_1775627461336_b28a0fwb",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-08T05:51:01.336Z",
+      "expiresAt": "2026-04-08T06:06:01.336Z"
+    },
+    {
+      "id": 138,
+      "userId": 1,
+      "accessToken": "mock_access_1_1775627540395_cnx39tvm",
+      "refreshToken": "mock_refresh_1_1775627540395_ytcx8xb9",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-08T05:52:20.395Z",
+      "expiresAt": "2026-04-08T06:07:20.395Z"
+    },
+    {
+      "id": 139,
+      "userId": 3,
+      "accessToken": "mock_access_3_1775627549844_ba09gxwg",
+      "refreshToken": "mock_refresh_3_1775627549844_qzgdmefx",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-08T05:52:29.844Z",
+      "expiresAt": "2026-04-08T06:07:29.844Z"
+    },
+    {
+      "id": 140,
+      "userId": 999,
+      "accessToken": "mock_access_999_1775627905358_pfhb1zoq",
+      "refreshToken": "mock_refresh_999_1775627905358_b2mnjiio",
+      "provider": "LOCAL",
+      "createdAt": "2026-04-08T05:58:25.358Z",
+      "expiresAt": "2026-04-08T06:13:25.358Z"
+    }
+  ],
+  "passwordResets": [
+    {
+      "id": 1,
+      "email": "inceprince92@gmail.com",
+      "token": "mock_reset_inceprince92gmailcom_1775588033823_tfduiwwt",
+      "used": false,
+      "expiresAt": "2026-04-07T19:23:53.823Z",
+      "createdAt": "2026-04-07T18:53:53.823Z"
+    }
+  ],
+  "smeApplications": [
+    {
+      "id": "1",
+      "userId": "101",
+      "expertiseSummary": "React trainer",
+      "experienceYears": 5,
+      "certifications": null,
+      "portfolioUrl": null,
+      "bio": null,
+      "linkedinUrl": null,
+      "topicSlugs": [
+        "react"
+      ],
+      "status": "PENDING",
+      "adminNote": null,
+      "reviewedAt": null,
+      "reviewedById": null,
+      "createdAt": "2026-03-27T06:44:29.522Z",
+      "updatedAt": "2026-03-27T06:44:29.522Z"
+    }
+  ],
+  "smeDocuments": [],
+  "workshopRequestsBoard": [
+    {
+      "id": "wreq-1",
+      "requesterUserId": "1",
+      "topic": "Workshop Request",
+      "description": "Need DevOps workshop for our development team. Focus on CI/CD pipelines and containerization using Docker and Kubernetes.",
+      "budget": 50000,
+      "preferredDate": "2024-03-15",
+      "status": "VISIBLE_TO_SMES",
+      "adminNote": null,
+      "reviewedBy": "999",
+      "reviewedAt": "2026-04-07T15:12:57.412Z",
+      "createdAt": "2026-03-30T05:26:07.442Z",
+      "updatedAt": "2026-04-07T15:12:57.412Z"
+    },
+    {
+      "id": "wreq-2",
+      "requesterUserId": "2",
+      "topic": "Workshop Request",
+      "description": "Introduction to AI workshop for beginners. Cover basic concepts and practical applications.",
+      "budget": 15000,
+      "preferredDate": "2024-03-20",
+      "status": "VISIBLE_TO_SMES",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.452Z",
+      "updatedAt": "2026-03-30T05:26:07.452Z"
+    },
+    {
+      "id": "wreq-3",
+      "requesterUserId": "5",
+      "topic": "Workshop Request",
+      "description": "Advanced React workshop for computer science students. Include hooks, state management, and performance optimization.",
+      "budget": 35000,
+      "preferredDate": "2024-03-25",
+      "status": "VISIBLE_TO_SMES",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.452Z",
+      "updatedAt": "2026-03-30T05:26:07.452Z"
+    },
+    {
+      "id": "wreq-4",
+      "requesterUserId": "4",
+      "topic": "Workshop Request",
+      "description": "Cybersecurity awareness workshop for startup team. Focus on common threats and prevention strategies.",
+      "budget": 20000,
+      "preferredDate": "2024-04-01",
+      "status": "VISIBLE_TO_SMES",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.452Z",
+      "updatedAt": "2026-03-30T05:26:07.452Z"
+    },
+    {
+      "id": "wreq-5",
+      "requesterUserId": "8",
+      "topic": "Workshop Request",
+      "description": "Machine Learning fundamentals for our data team. Include supervised and unsupervised learning algorithms.",
+      "budget": 60000,
+      "preferredDate": "2024-04-05",
+      "status": "PENDING",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.452Z",
+      "updatedAt": "2026-03-30T05:26:07.452Z"
+    },
+    {
+      "id": "wreq-6",
+      "requesterUserId": "7",
+      "topic": "Workshop Request",
+      "description": "Python for data science workshop. Include pandas, numpy, and data visualization.",
+      "budget": 18000,
+      "preferredDate": "2024-04-10",
+      "status": "PENDING",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.452Z",
+      "updatedAt": "2026-03-30T05:26:07.452Z"
+    },
+    {
+      "id": "wreq-7",
+      "requesterUserId": "1",
+      "topic": "Workshop Request",
+      "description": "Blockchain fundamentals workshop for fintech team. Cover smart contracts and decentralized applications.",
+      "budget": 45000,
+      "preferredDate": "2024-04-12",
+      "status": "PENDING",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.452Z",
+      "updatedAt": "2026-03-30T05:26:07.452Z"
+    },
+    {
+      "id": "wreq-8",
+      "requesterUserId": "5",
+      "topic": "Workshop Request",
+      "description": "UX Design thinking workshop for product team. Include user research and design principles.",
+      "budget": 32000,
+      "preferredDate": "2024-04-15",
+      "status": "REJECTED",
+      "adminNote": null,
+      "reviewedBy": "999",
+      "reviewedAt": "2026-04-07T15:20:32.344Z",
+      "createdAt": "2026-03-30T05:26:07.453Z",
+      "updatedAt": "2026-04-07T15:20:32.344Z"
+    },
+    {
+      "id": "wreq-9",
+      "requesterUserId": "8",
+      "topic": "Workshop Request",
+      "description": "Digital marketing strategies workshop for marketing team. Cover SEO, social media, and growth hacking.",
+      "budget": 25000,
+      "preferredDate": "2024-04-18",
+      "status": "REJECTED",
+      "adminNote": null,
+      "reviewedBy": "999",
+      "reviewedAt": "2026-04-07T15:20:32.833Z",
+      "createdAt": "2026-03-30T05:26:07.453Z",
+      "updatedAt": "2026-04-07T15:20:32.833Z"
+    },
+    {
+      "id": "wreq-10",
+      "requesterUserId": "4",
+      "topic": "Workshop Request",
+      "description": "Mobile app development workshop. Include iOS and Android development basics.",
+      "budget": 42000,
+      "preferredDate": "2024-04-20",
+      "status": "APPROVED",
+      "adminNote": null,
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-03-30T05:26:07.453Z",
+      "updatedAt": "2026-03-30T05:26:07.453Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": "sup-1",
+      "type": "TECHNICAL",
+      "subject": "Unable to join live workshop session",
+      "message": "The join button keeps loading and the room never opens on Chrome.",
+      "priority": "HIGH",
+      "status": "OPEN",
+      "reporterName": "Riya Sharma",
+      "reporterEmail": "riya.sharma@example.com",
+      "reporterRole": "individual",
+      "adminNote": null,
+      "resolvedAt": null,
+      "resolvedById": null,
+      "createdAt": "2026-04-07T15:30:18.017Z",
+      "updatedAt": "2026-04-07T15:30:18.018Z"
+    },
+    {
+      "id": "sup-2",
+      "type": "PAYMENT",
+      "subject": "Payment deducted but booking not confirmed",
+      "message": "Amount was debited, but my booking page still shows pending.",
+      "priority": "URGENT",
+      "status": "OPEN",
+      "reporterName": "Aarav Mehta",
+      "reporterEmail": "aarav.mehta@example.com",
+      "reporterRole": "institution",
+      "adminNote": null,
+      "resolvedAt": null,
+      "resolvedById": null,
+      "createdAt": "2026-04-07T15:30:18.018Z",
+      "updatedAt": "2026-04-07T15:30:18.018Z"
+    },
+    {
+      "id": "sup-3",
+      "type": "ACCOUNT",
+      "subject": "SME profile documents not reflecting after upload",
+      "message": "Uploaded certifications appear successful but disappear after refresh.",
+      "priority": "MEDIUM",
+      "status": "IN_PROGRESS",
+      "reporterName": "Neha Kapoor",
+      "reporterEmail": "neha.kapoor@example.com",
+      "reporterRole": "sme",
+      "adminNote": "Engineering reproduction requested.",
+      "resolvedAt": null,
+      "resolvedById": "999",
+      "createdAt": "2026-04-07T15:30:18.018Z",
+      "updatedAt": "2026-04-07T15:30:18.018Z"
+    }
+  ]
+}
